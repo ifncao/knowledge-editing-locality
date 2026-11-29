@@ -95,11 +95,11 @@ def transitions(biographies, benchmark, selected, clusters):
     for name, group, prompts, native, lost, passed_loss, missed in sets:
         risk = clustered_percent(clusters[group], as_count(passed_loss), as_count(native))
         rows.append([name, fraction(native, prompts), fraction(passed_loss, lost), fraction(passed_loss, missed), risk])
-    return table(["Setting", "Initially correct", r"\shortstack{Passed /\\all losses}",
-                  r"\shortstack{New / all\\passing misses}", r"\shortstack{Missed loss among initially\\correct (\%, 95\% interval)}"],
-                 rows, "The last three columns count the same events. A previously matching answer is lost after editing "
-                 "while the two-answer test still passes. CounterFact checks the recorded first token. "
-                 "The biographies require a complete answer after four Target only updates. Intervals resample whole edits or biography worlds.", "tab:transitions", "lrrrr")
+    return table(["Setting", r"\shortstack{Pre-edit\\matches}", r"\shortstack{Passed /\\new losses}",
+                  r"\shortstack{New losses /\\passing misses}", r"\shortstack{Passed losses among pre-edit\\matches (\%, 95\% interval)}"],
+                 rows, "The last three columns share a numerator, the number of pre-edit matches lost after editing that still pass the pairwise test. "
+                 "CounterFact checks the recorded first token. The biographies require a complete answer after four target-only updates. "
+                 "Intervals resample whole edits or biography worlds.", "tab:transitions", "lrrrr")
 
 
 def rivals(biographies):

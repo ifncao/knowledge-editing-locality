@@ -6,7 +6,7 @@ Only the selected table rows receive Adam updates. The original fitting code sup
 
 ## Reproduce one world
 
-Python 3.12, NumPy, PyTorch 2.8.0 with CUDA 12.8, tokenizers 0.22.2 and einops 0.8.2 were used on an RTX 5090. The compact replay-input archive supplies the original model and edit runtime. The acquired model weights are separate inputs. Their digests and the frozen design links are in the adjacent specification and original study checkpoint inventory. The two runtime archives supply experiment plans, vocabulary/tokenizer, code and native reference arrays. Starting checkpoints can be verified against the included ordinary reference inventory for either cohort.
+Exact replay requires an RTX 5090. The original environment used Python 3.12, NumPy, PyTorch 2.8.0 with CUDA 12.8, tokenizers 0.22.2 and einops 0.8.2. The replay-input archive supplies the model and edit code, case plans, tokenizer, and reference arrays. Download the acquired weights for a world from the [public checkpoint release](https://github.com/ifncao/knowledge-editing-locality/releases/tag/v1.0.0). Their SHA-256 digests are in `acquired_checkpoints.json`. For the example below, use world 18101's `148M-ordinary-acquired.pt` in the current directory, or pass its path to `--checkpoint`. Run the commands from `supplement/engram` in the checkout or from `engram` in the extracted supplement.
 
 ```sh
 mkdir -p runtime
@@ -15,11 +15,12 @@ python check_schema.py --base runtime
 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false python bridge.py --base runtime --checkpoint 148M-ordinary-acquired.pt --world 18101 --acquisition ordinary --out replay
 ```
 
-To reconstruct the same runtime from separate source archives, run `python prepare_replay.py --dose-runtime dose-runtime-v3.tar.gz --routes-runtime routes-replay.tar.gz --out runtime`. Replay the paired arm with its own matching checkpoint and the argument `--acquisition paired`. To verify the full bridge archive on CPU, use Python with NumPy. Adding the original paired-dose directory also verifies historical coarse-grid compatibility.
+For the paired arm, use the corresponding `148M-paired-acquired.pt`, `--acquisition paired`, and a separate output directory. To verify the saved scores on CPU, extract `actual-edit-raw.tar.gz` from this directory and run the commands below. The second command also compares the paired arm with the included historical coarse-grid scores.
 
 ```sh
+tar xzf actual-edit-raw.tar.gz
 python audit.py --raw raw --out internal_readback.json
-python audit.py --raw raw --paired-history historical_dose_raw --out audit_recomputed.json
+python audit.py --raw raw --paired-history ../historical/dose --out audit_recomputed.json
 ```
 
 ## Per-case scores

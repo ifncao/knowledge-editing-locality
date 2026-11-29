@@ -6,9 +6,9 @@ An edit can pass a two-answer locality test while removing an answer the model p
 
 ## Manuscript and materials
 
-- [Preprint PDF](https://github.com/ifncao/knowledge-editing-locality/releases/download/v1.0.1/preprint.pdf)
+- [Final preprint PDF](https://github.com/ifncao/knowledge-editing-locality/releases/download/v1.0.2/preprint.pdf)
 - [LaTeX manuscript](manuscript/) with the figure, numerical tables, and bibliography
-- [Research supplement](supplement/) with the scored prompts, generations, edit vectors, analysis code, and instructions for replay
+- [Research supplement](supplement/) with the scored prompts, generations, edit vectors, analysis code, and instructions for replay. A [ZIP download](https://github.com/ifncao/knowledge-editing-locality/releases/download/v1.0.2/supplement.zip) is available for offline use.
 - [Biography checkpoints](checkpoints/) for replaying the synthetic models
 
 The preprint credits OpenAI GPT, used through Codex, for drafting and describes the other AI assistance used in the study.

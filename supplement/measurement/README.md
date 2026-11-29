@@ -1,13 +1,17 @@
 # Edit outcomes and stopping rules
 
-`edit_audit.py` independently reads the raw score arrays, free completions and immutable answer inventories for all 384 edit episodes (192 assignments in each of two acquisition regimes). It requires Python 3.10+ and NumPy. `schedules.py` and the earlier-run check use only the Python standard library. The inputs are anonymous. From this directory, adjust the input paths to the layout of the evidence archive.
+`edit_audit.py` independently reads the raw score arrays, free completions and immutable answer inventories for all 384 edit episodes (192 assignments in each of two acquisition regimes). It requires Python 3.10+ and NumPy. `schedules.py` and the earlier-run check use only the Python standard library. Run `python ../verify.py --output /path/to/verification` from this directory to rebuild the measured panels and stopping rules from the included arrays.
+
+To run the biography reduction on its own, use the included saved edits and historical score file.
 
 ```sh
-python schedules.py --legacy-rows ../audit/historical_questions.csv.gz --out history
-python reproduce.py --raw ../engram/raw --historical-rows ../audit/historical_questions.csv.gz --out results
+mkdir -p replay-data
+tar xzf ../engram/actual-edit-raw.tar.gz -C replay-data
+python schedules.py --legacy-rows ../audit/historical_questions.csv.gz --out recomputed-history
+python reproduce.py --raw replay-data/raw --historical-rows ../audit/historical_questions.csv.gz --out recomputed-results
 ```
 
-The historical scores can also be read directly from `two-answer-tests-evidence.zip` with `--previous-evidence`. Running `history_check.py --previous-evidence two-answer-tests-evidence.zip --out history/history_validation.json` compares the expanded stopping analysis against every original mean-token stopping choice, held-out component and full-data curve. `trace_replay.py --previous-evidence two-answer-tests-evidence.zip --out history/raw_state_hashes.csv.gz` independently extracts all earlier native, erasure and common edited parameter, focal and generation hashes from the source tensors. The new evidence includes the historical per-question file so readers can recompute the new analysis offline. Use the older archive only to run the extra historical-publication check.
+Use fresh output directories when keeping the distributed reference outputs for comparison. The `history_check.py` and `trace_replay.py` scripts also support comparison against an earlier separate evidence ZIP. The included historical question scores and hashes are sufficient for checking the results in this preprint.
 
 ## What the tables contain
 
