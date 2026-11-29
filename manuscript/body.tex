@@ -88,8 +88,10 @@ The public evidence comes from one editor and checkpoint, with English cloze pro
 
 The stopping result comes from one synthetic generator, one model architecture, and eight starting models. It measures a particular locality--paraphrase trade-off with an equal-weight harmonic mean over a discrete grid. Its intervals compare fixed steps across worlds. The public and synthetic rates use different editors, neighborhoods and matching rules, so a difference between them describes the settings as a whole. The stopping analysis followed inspection of the coarse biography trajectories. The separate public recall sample was screened using a design fixed before its edited outputs were scored.
 
-\paragraph{Data and materials.}
-The \href{https://github.com/ifncao/knowledge-editing-locality}{public companion repository} supplies code and data. Its supplement contains the case inventories, prompt-level scores and generations, public edit vectors, analysis code, and instructions to replay the measured edits. The biography checkpoint archive supplies all 16 acquired endpoints, their eight shared pretraining starts, and the continuation inputs. The biographies are fictional. CounterFact uses deliberately counterfactual edit requests.
+\subsection*{Data and materials}
+\noindent\url{https://github.com/ifncao/knowledge-editing-locality}
+
+The supplement contains the case inventories, prompt-level scores and generations, public edit vectors, analysis code, and instructions to replay the measured edits. The biography checkpoint archive supplies all 16 acquired endpoints, their eight shared pretraining starts, and the continuation inputs. The biographies are fictional. CounterFact uses deliberately counterfactual edit requests.
 
 \paragraph{AI disclosure.}
 OpenAI GPT, used through Codex, drafted this preprint. Codex and Claude also assisted with earlier study design, implementation, and analysis. The paper identifies the AI-assisted reading of public answer slots separately from the numerical measurements.

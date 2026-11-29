@@ -6,7 +6,7 @@ An edit can pass a two-answer locality test while removing an answer the model p
 
 ## Manuscript and materials
 
-- [Preprint PDF and downloadable archives](https://github.com/ifncao/knowledge-editing-locality/releases/tag/v1.0.0)
+- [Preprint PDF](https://github.com/ifncao/knowledge-editing-locality/releases/download/v1.0.1/preprint.pdf)
 - [LaTeX manuscript](manuscript/) with the figure, numerical tables, and bibliography
 - [Research supplement](supplement/) with the scored prompts, generations, edit vectors, analysis code, and instructions for replay
 - [Biography checkpoints](checkpoints/) for replaying the synthetic models
