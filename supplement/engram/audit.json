@@ -1,0 +1,441 @@
+{
+  "counts": {
+    "all_candidate_tokens": 6423984,
+    "backbone_forwards": 45820,
+    "free_replay_argmax_disagreements": 0,
+    "free_tokens": 311335,
+    "geometry_pair_checks": 21504,
+    "geometry_pair_pass_changes": 43,
+    "head_projection_positions": 3475764,
+    "independent_edits": 384,
+    "native_folds_replayed": 32,
+    "paired_common_states": 1920,
+    "paired_generated_answer_mismatches": 0,
+    "paired_generated_answers": 15360,
+    "paired_historical_pair_decision_disagreements": 0,
+    "paired_raw_focal_logp_mismatches": 0,
+    "paired_raw_focal_logps": 141000,
+    "paired_row_digest_mismatches": 0,
+    "paired_row_digests": 3840,
+    "physical_input_tokens": 28443056,
+    "roster_candidates": 1651704,
+    "roster_prompt_states": 21504,
+    "teacher_forced_unique_edges": 5105964
+  },
+  "historical_reference_compared": true,
+  "maxima": {
+    "free_mismatch_confidence": 0,
+    "geometry_abs_pair_candidate_mean_nats": 2.684669615700841,
+    "paired_focal_abs_logp_difference": 0
+  },
+  "worlds": {
+    "18101/ordinary": {
+      "counts": {
+        "all_candidate_tokens": 421934,
+        "backbone_forwards": 3044,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 19504,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 3,
+        "head_projection_positions": 227734,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "physical_input_tokens": 1851784,
+        "roster_candidates": 108544,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 334934
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 0.6138882637023926
+      }
+    },
+    "18101/paired": {
+      "counts": {
+        "all_candidate_tokens": 421934,
+        "backbone_forwards": 3044,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 18892,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 1,
+        "head_projection_positions": 227734,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "paired_common_states": 240,
+        "paired_generated_answer_mismatches": 0,
+        "paired_generated_answers": 1920,
+        "paired_historical_pair_decision_disagreements": 0,
+        "paired_raw_focal_logp_mismatches": 0,
+        "paired_raw_focal_logps": 17180,
+        "paired_row_digest_mismatches": 0,
+        "paired_row_digests": 480,
+        "physical_input_tokens": 1851784,
+        "roster_candidates": 108544,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 334934
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 0.6104726791381836,
+        "paired_focal_abs_logp_difference": 0
+      }
+    },
+    "18102/ordinary": {
+      "counts": {
+        "all_candidate_tokens": 401240,
+        "backbone_forwards": 2820,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 19599,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 4,
+        "head_projection_positions": 211286,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "physical_input_tokens": 1752494,
+        "roster_candidates": 103206,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 313148
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 0.6407256126403809
+      }
+    },
+    "18102/paired": {
+      "counts": {
+        "all_candidate_tokens": 401240,
+        "backbone_forwards": 2820,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 19177,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 2,
+        "head_projection_positions": 211286,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "paired_common_states": 240,
+        "paired_generated_answer_mismatches": 0,
+        "paired_generated_answers": 1920,
+        "paired_historical_pair_decision_disagreements": 0,
+        "paired_raw_focal_logp_mismatches": 0,
+        "paired_raw_focal_logps": 17920,
+        "paired_row_digest_mismatches": 0,
+        "paired_row_digests": 480,
+        "physical_input_tokens": 1752494,
+        "roster_candidates": 103206,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 313148
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 2.4030685424804688,
+        "paired_focal_abs_logp_difference": 0
+      }
+    },
+    "18103/ordinary": {
+      "counts": {
+        "all_candidate_tokens": 394960,
+        "backbone_forwards": 3000,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 19184,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 1,
+        "head_projection_positions": 200496,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "physical_input_tokens": 1809806,
+        "roster_candidates": 104768,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 303920
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 2.2076821327209473
+      }
+    },
+    "18103/paired": {
+      "counts": {
+        "all_candidate_tokens": 394960,
+        "backbone_forwards": 3000,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 18427,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 3,
+        "head_projection_positions": 200496,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "paired_common_states": 240,
+        "paired_generated_answer_mismatches": 0,
+        "paired_generated_answers": 1920,
+        "paired_historical_pair_decision_disagreements": 0,
+        "paired_raw_focal_logp_mismatches": 0,
+        "paired_raw_focal_logps": 17270,
+        "paired_row_digest_mismatches": 0,
+        "paired_row_digests": 480,
+        "physical_input_tokens": 1809806,
+        "roster_candidates": 104768,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 303920
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 1.330610752105713,
+        "paired_focal_abs_logp_difference": 0
+      }
+    },
+    "18104/ordinary": {
+      "counts": {
+        "all_candidate_tokens": 412650,
+        "backbone_forwards": 2868,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 19220,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 6,
+        "head_projection_positions": 230314,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "physical_input_tokens": 1802656,
+        "roster_candidates": 101500,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 330470
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 1.2542457580566406
+      }
+    },
+    "18104/paired": {
+      "counts": {
+        "all_candidate_tokens": 412650,
+        "backbone_forwards": 2868,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 18620,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 5,
+        "head_projection_positions": 230314,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "paired_common_states": 240,
+        "paired_generated_answer_mismatches": 0,
+        "paired_generated_answers": 1920,
+        "paired_historical_pair_decision_disagreements": 0,
+        "paired_raw_focal_logp_mismatches": 0,
+        "paired_raw_focal_logps": 17630,
+        "paired_row_digest_mismatches": 0,
+        "paired_row_digests": 480,
+        "physical_input_tokens": 1802656,
+        "roster_candidates": 101500,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 330470
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 2.684669615700841,
+        "paired_focal_abs_logp_difference": 0
+      }
+    },
+    "18105/ordinary": {
+      "counts": {
+        "all_candidate_tokens": 381342,
+        "backbone_forwards": 2600,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 19366,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 3,
+        "head_projection_positions": 205620,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "physical_input_tokens": 1693584,
+        "roster_candidates": 101152,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 305428
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 2.4107019901275635
+      }
+    },
+    "18105/paired": {
+      "counts": {
+        "all_candidate_tokens": 381342,
+        "backbone_forwards": 2600,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 18245,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 1,
+        "head_projection_positions": 205620,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "paired_common_states": 240,
+        "paired_generated_answer_mismatches": 0,
+        "paired_generated_answers": 1920,
+        "paired_historical_pair_decision_disagreements": 0,
+        "paired_raw_focal_logp_mismatches": 0,
+        "paired_raw_focal_logps": 17770,
+        "paired_row_digest_mismatches": 0,
+        "paired_row_digests": 480,
+        "physical_input_tokens": 1693584,
+        "roster_candidates": 101152,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 305428
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 0.8585343360900879,
+        "paired_focal_abs_logp_difference": 0
+      }
+    },
+    "18106/ordinary": {
+      "counts": {
+        "all_candidate_tokens": 387836,
+        "backbone_forwards": 2622,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 22361,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 3,
+        "head_projection_positions": 212100,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "physical_input_tokens": 1663114,
+        "roster_candidates": 101404,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 312160
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 0.7631549835205078
+      }
+    },
+    "18106/paired": {
+      "counts": {
+        "all_candidate_tokens": 387836,
+        "backbone_forwards": 2622,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 21243,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 2,
+        "head_projection_positions": 212100,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "paired_common_states": 240,
+        "paired_generated_answer_mismatches": 0,
+        "paired_generated_answers": 1920,
+        "paired_historical_pair_decision_disagreements": 0,
+        "paired_raw_focal_logp_mismatches": 0,
+        "paired_raw_focal_logps": 18000,
+        "paired_row_digest_mismatches": 0,
+        "paired_row_digests": 480,
+        "physical_input_tokens": 1663114,
+        "roster_candidates": 101404,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 312160
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 0.6772802481427789,
+        "paired_focal_abs_logp_difference": 0
+      }
+    },
+    "18107/ordinary": {
+      "counts": {
+        "all_candidate_tokens": 389618,
+        "backbone_forwards": 2934,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 20200,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 3,
+        "head_projection_positions": 208616,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "physical_input_tokens": 1719622,
+        "roster_candidates": 101184,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 308456
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 1.0442695617675781
+      }
+    },
+    "18107/paired": {
+      "counts": {
+        "all_candidate_tokens": 389618,
+        "backbone_forwards": 2934,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 18613,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 2,
+        "head_projection_positions": 208616,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "paired_common_states": 240,
+        "paired_generated_answer_mismatches": 0,
+        "paired_generated_answers": 1920,
+        "paired_historical_pair_decision_disagreements": 0,
+        "paired_raw_focal_logp_mismatches": 0,
+        "paired_raw_focal_logps": 17610,
+        "paired_row_digest_mismatches": 0,
+        "paired_row_digests": 480,
+        "physical_input_tokens": 1719622,
+        "roster_candidates": 101184,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 308456
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 1.0618343353271484,
+        "paired_focal_abs_logp_difference": 0
+      }
+    },
+    "18108/ordinary": {
+      "counts": {
+        "all_candidate_tokens": 422412,
+        "backbone_forwards": 3022,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 19605,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 1,
+        "head_projection_positions": 241716,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "physical_input_tokens": 1928468,
+        "roster_candidates": 104094,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 344466
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 0.6718788146972656
+      }
+    },
+    "18108/paired": {
+      "counts": {
+        "all_candidate_tokens": 422412,
+        "backbone_forwards": 3022,
+        "free_replay_argmax_disagreements": 0,
+        "free_tokens": 19079,
+        "geometry_pair_checks": 1344,
+        "geometry_pair_pass_changes": 3,
+        "head_projection_positions": 241716,
+        "independent_edits": 24,
+        "native_folds_replayed": 2,
+        "paired_common_states": 240,
+        "paired_generated_answer_mismatches": 0,
+        "paired_generated_answers": 1920,
+        "paired_historical_pair_decision_disagreements": 0,
+        "paired_raw_focal_logp_mismatches": 0,
+        "paired_raw_focal_logps": 17620,
+        "paired_row_digest_mismatches": 0,
+        "paired_row_digests": 480,
+        "physical_input_tokens": 1928468,
+        "roster_candidates": 104094,
+        "roster_prompt_states": 1344,
+        "teacher_forced_unique_edges": 344466
+      },
+      "maxima": {
+        "free_mismatch_confidence": 0,
+        "geometry_abs_pair_candidate_mean_nats": 0.6944929361343384,
+        "paired_focal_abs_logp_difference": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "agrees_with_primary_reducer": true,
+  "conditional": {
+    "fraction_initially_correct": {
+      "ci": [
+        0.075,
+        0.146875
+      ],
+      "denominator": 1280,
+      "estimate": 0.10859375,
+      "numerator": 139
+    },
+    "loss_among_native_correct": {
+      "ci": [
+        0.0,
+        0.07142857142857142
+      ],
+      "denominator": 139,
+      "estimate": 0.02877697841726619,
+      "numerator": 4
+    },
+    "missed_loss_all": {
+      "ci": [
+        0.0,
+        0.00546875
+      ],
+      "denominator": 1280,
+      "estimate": 0.00234375,
+      "numerator": 3
+    },
+    "missed_of_lost": {
+      "ci": [
+        0.5,
+        1.0
+      ],
+      "denominator": 4,
+      "estimate": 0.75,
+      "numerator": 3
+    },
+    "native5_caught_of_lost_pass": {
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "denominator": 3,
+      "estimate": 0.0,
+      "numerator": 0.0
+    },
+    "newly_correct_all": {
+      "ci": [
+        0.0015625,
+        0.0125
+      ],
+      "denominator": 1280,
+      "estimate": 0.00625,
+      "numerator": 8
+    },
+    "preexisting_share_of_post_wrong_pass": {
+      "ci": [
+        0.992018244013683,
+        1.0
+      ],
+      "denominator": 852,
+      "estimate": 0.9964788732394366,
+      "numerator": 849
+    },
+    "uniform5_caught_of_lost_pass": {
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "denominator": 3,
+      "estimate": 0.0,
+      "numerator": 0.0
+    }
+  },
+  "edited_cases": 128,
+  "totals": {
+    "changed_among_preexisting_pass_misses": 20,
+    "changed_continuation_among_preexisting_pass_misses": 149,
+    "changed_first_token": 70,
+    "correct_pair_rejected": 0,
+    "full_caught_all_wrong_pass": 494.0,
+    "full_caught_new_loss_pass": 0.0,
+    "full_rejected_correct_pass": 0.0,
+    "gained": 8,
+    "lost": 4,
+    "n": 1280,
+    "native1_caught_all_wrong_pass": 486.0,
+    "native1_caught_new_loss_pass": 0.0,
+    "native1_rejected_correct_pass": 0.0,
+    "native5_caught_all_wrong_pass": 490.0,
+    "native5_caught_new_loss_pass": 0.0,
+    "native5_rejected_correct_pass": 0.0,
+    "new_to_correction": 0,
+    "passed_lost": 3,
+    "post_original": 143,
+    "post_pass": 995,
+    "post_third_pass": 852,
+    "pre_original": 139,
+    "pre_pass": 1039,
+    "pre_third_pass": 900,
+    "preexisting_post_wrong_pass": 849,
+    "third_passed_lost": 3,
+    "uniform5_caught_all_wrong_pass": 212.623748423761,
+    "uniform5_caught_new_loss_pass": 0.0,
+    "uniform5_rejected_correct_pass": 0.0,
+    "wrong_among_pass": 852
+  }
+}

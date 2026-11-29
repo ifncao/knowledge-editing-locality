@@ -1,0 +1,95 @@
+\section{Introduction}
+
+Consider a CounterFact edit that places Sydney Hospital in Germany. Before the edit, GPT-2 XL completes a prompt about which country contains Tennant Creek Airport with \emph{Australia}. After the edit, it generates \emph{Georgia}. The prompt still receives full credit under CounterFact's neighborhood success metric because Australia is more likely than Germany \citep{meng2022rome}. Georgia, the answer the edited model actually gives, never enters that comparison.
+
+The same score can accompany several outcomes. The edit can remove a previously available answer, the model can miss the reference already, or the model can express the expected answer differently. We follow the same prompts before and after an edit to distinguish these outcomes. On CounterFact, we measure which changes the score overlooks and examine the resulting text. In controlled biographies, we hold the edit trajectory fixed and ask whether the locality measure changes the number of updates a researcher would choose. These are two consequences of the same measurement choice.
+
+\section{How we measure preservation}\label{sec:measurement}
+
+Let $x$ be an untargeted prompt, $g$ its reference answer, and $d$ the replacement taught by the edit on a different prompt. The two-answer test gives $x$ credit if $s_x(g)>s_x(d)$. For an answer $a$ with $L$ tokens, we use its mean teacher-forced log probability, excluding the end marker,
+\begin{equation}\label{eq:pair}
+s_x(a)=\frac{1}{L}\sum_{i=1}^{L}\log p_\theta(a_i\mid x,a_{<i}).
+\end{equation}
+CounterFact's neighborhood success aggregates such comparisons. The ranking describes the relative support for two answers. Preservation of generated answers requires observing what the model said at both checkpoints.
+
+We call a prompt a \emph{passing miss} when its edited generation fails to match $g$ and its pairwise score passes. We call it a \emph{new loss} if the original model generated $g$ and the edited model did not. Table~\ref{tab:transitions} cross-tabulates these outcomes. Dividing their intersection by all new losses measures how often the pair misses a loss. Dividing by all passing misses measures how many of those misses arose after the edit. Dividing by initially matching prompts measures the fraction of previously available answers that were lost despite a pass. We score the first token on CounterFact and the complete answer with an end marker in the biographies.
+
+\input{transitions_table}
+
+\section{What changed on CounterFact?}\label{sec:public}
+
+\paragraph{Design.}
+We apply Rank-One Model Editing (ROME) to GPT-2 XL (1.5B parameters) and restore the original weights between edits \citep{meng2022rome}. Each edit supplies ten CounterFact neighborhood prompts about other subjects with the same relation and reference object. The objects in these comparisons each occupy one GPT-2 answer token. One forward pass gives the pairwise comparison and the greedy first token. We also decode up to 16 tokens to read the answer in context. The two samples are disjoint at the edit level. We resample whole edits for 95\% intervals.
+
+\paragraph{Benchmark sample.}
+A fixed hash selected 128 edits from the 20,129 cases with at least five alternative objects for the relation. Across 1,280 neighborhood prompts, the reference beat the correction 1,039 times before editing and 995 times after it. Reference matches rose from 139 to 143, with four losses and eight gains. Of the 852 post-edit misses that passed the pair, 849 already lacked the reference token. Within those 849 prompts, 20 nevertheless changed their first token and 149 changed somewhere in the recorded continuation.
+
+The three newly lost matches that still passed also escaped a comparison against the full relation inventory. They were the airport example, a capital-city answer that changed from \emph{Lisbon} to \emph{of Lisbon}, and an answer about where Marcel Duchamp worked that changed from \emph{Paris} to \emph{New York}. Both cities figure in his career.\footnote{The \href{https://www.adgnt.com.au/airports}{airport operator} locates Tennant Creek Airport in Australia's Northern Territory. The \href{https://www.moma.org/artists/1634-marcel-duchamp}{Museum of Modern Art} documents Duchamp's ties to both Paris and New York.}
+
+\paragraph{Sample screened for recall.}
+To observe more answers at risk, we screened a fresh set of cases in a fixed order. The unedited model had to give the reference token on the edit prompt and on at least five of the ten neighborhood prompts. The first 192 qualifying edits came from 5,517 screened cases. Of 1,251 initially matching neighborhood prompts, 79 lost the reference token. The pair passed on 24 of these losses across 17 edits (30.4\% of the losses, 95\% interval [17.6, 43.9]). This was 1.9\% of the initially matching prompts. The benchmark sample's corresponding estimate was 2.2\%, based on three events.
+
+We selected five competitors for each prompt using the unedited model's scores, then evaluated the same five after the edit. Five objects from the relation inventory flagged nine of the 24 losses still passing the pair, as did the full inventory. The five highest-scoring tokens from the full vocabulary flagged all 24. The difference was 62.5 percentage points (95\% interval [34.4, 92.0]). The new first token had been the strongest eligible vocabulary alternative in 18 cases. A token-level alert can also capture a change in phrasing, as the two Intel examples in Table~\ref{tab:xeon} illustrate.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}p{.34\linewidth}p{.60\linewidth}@{}}
+\toprule
+Prompt & Edited completion begins \\
+\midrule
+Pentium 4, developed by & Motorola \\
+Pentium D is created by & the same company that makes the original Pentium \\
+\bottomrule
+\end{tabular}
+\caption{Two neighbors of an edit attributing the Xeon processor to Honda. Both began with \emph{Intel} before editing and still ranked Intel above Honda after editing. The second completion identifies the same manufacturer indirectly.}
+\label{tab:xeon}
+\end{table}
+
+One AI assistant checked the answer-bearing text of all 24 edited completions against documented sources. The nine flags from the relation list conflicted with the reference attribution. The fifteen additional vocabulary alerts comprised six conflicting attributions, six answers that still identified the intended referent, and three unresolved cases. The fifteen conflicts spanned nine edits. This reading concerns the edited answer slot, while eligibility was based on the unedited first token (Appendix~\ref{app:public}).\footnote{Intel documents both processor lines in its \href{https://www.intel.com/pressroom/kits/quickrefyr.htm}{processor history} and in the \href{https://www.intel.com/content/www/us/en/support/articles/000007314/processors.html}{Pentium D datasheets}.}
+
+\section{When does the locality score change the edit?}\label{sec:synthetic}
+
+\paragraph{Design.}
+We use eight separately pretrained 148M-parameter Engram models, each assigned a world of 120 fictional people. Engram hashes consecutive tokens into an embedding table and gates the retrieved values with the hidden state \citep{engram2026}. Questions about different facts for one person can read some of the same rows. From each start we taught two copies the same biographies, using two predictions per example. In ordinary acquisition, both predictions used the lookup. In paired acquisition, one bypassed it. The copies then practiced answering questions with lookup bypassed, using people outside the evaluation subset within each fold.
+
+Each world supplied 24 edits, with the model restored between edits. We update only the table rows indexed by the edited name. The \emph{target-only} objective teaches the correction on a single prompt. The \emph{target + KL} objective also penalizes Kullback--Leibler divergence from the unedited model on two other facts about the same person. We test locality on two further facts, yielding 384 held questions per acquisition condition and objective. Every held question reads edited rows and asks about a relation whose answer inventory excludes the correction. We also evaluate questions about other people on the edited relation, for which the two answers are of the same type. Correctness requires the exact answer followed immediately by the end marker. Appendix~\ref{app:bio} specifies training, optimization, and controls.
+
+\paragraph{Previously correct answers can disappear while passing.}
+After four target-only updates, all 192 edits produced their correction on the directly edited question in both acquisition conditions. Ordinary acquisition lost 164 previously correct held answers, 125 of which passed the pair. The corresponding counts for paired acquisition were 104 and 86. The third answer often outscored the reference by the evaluator's own mean token score. At four updates this held for 101 of 122 ordinary passing misses and 63 of 74 paired passing misses that generated another listed answer. For example, an edit to one person's mentor changed the model's answer about his college major from \emph{Biology} to \emph{Sociology}. Both majors outranked the new mentor's name, and Sociology outranked Biology.
+
+On other-person, same-relation prompts sharing an edited row, the pair passed on 14 of 15 losses after ordinary acquisition and all four losses after paired acquisition. There were 165 and 177 initially correct prompts, respectively. With disjoint rows along the measured path, all 171 and 183 initially correct answers survived through 64 updates. This control checks the case where the correction is a competing answer of the appropriate type. Appendix~\ref{app:rivals} reports the comparisons with additional rivals, including the cost of rejecting answers that were actually generated correctly.
+
+\paragraph{The same edit trajectory can favor different stopping points.}
+At each of eleven update counts, we measured the fraction of prompts on which the model generated the correction on the directly edited question and on a paraphrase. We measured locality on the two held questions using either pairwise ranking or exact generation. In each fold, we chose the earliest step maximizing the harmonic mean of these three rates on seven worlds and evaluated the chosen step on the eighth. Only the locality measure changed. The folds reuse training worlds, and outcomes within a world share a model.
+
+
+
+Pairwise locality selected a later update in all 32 held-world comparisons on the eleven-step grid, across both acquisition conditions and objectives. On the original five-step grid, with the same direct and paraphrase scoring, it selected later in 15 comparisons and tied in 17. The grid matters because it determines which points on Figure~\ref{fig:curves} are available.
+
+For paired acquisition with the target + KL objective, the pair selected twelve updates and generation selected four in each fold on the finer grid. Both choices gave the taught answer on all 192 direct questions. Going from four to twelve improved paraphrase accuracy from 124/192 to 151/192 and reduced preservation of other facts from 283/384 to 198/384. The paired differences across worlds for these two fixed steps were $+14.1$ percentage points [8.2, 19.9] and $-22.1$ [$-26.7$, $-17.6$], respectively (95\% intervals). Appendix~\ref{app:stopping} gives all four conditions and examines how the comparison depends on the weight assigned to locality.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=.93\linewidth]{figures/trajectories.pdf}
+\caption{Edit trajectories in eight biography worlds. The two locality curves evaluate the same held prompts using a pairwise score or exact generation. Shaded areas show pointwise 95\% intervals across worlds. The horizontal axis is spaced by $\log_2(1+\mathrm{steps})$.}
+\label{fig:curves}
+\end{figure}
+\FloatBarrier
+
+\section{Relation to prior work}
+
+CounterFact and EngramEdit compare a reference with the requested replacement on neighboring prompts \citep{meng2022rome,cai2026engramedit}. \citet{hoelscher-obermaier-etal-2023-detecting} construct dynamic neighborhoods and measure changes to the next-token distribution. \citet{baghel2025underedit} compare pairwise success with top-token accuracy, use pre-edit recall to screen neighbors for neighbor-assisted editing, and study repeated edits. \citet{liu2026editlocality} document low reference recall and propose measuring the overlap of high-ranked vocabulary tokens before and after an edit. \citet{pohl-etal-2025-towards} show that changing evaluation formats can reorder editing methods. We trace individual losses through an unchanged candidate comparison and isolate how that comparison affects stopping on fixed edit trajectories. Following the generated answer also brings surface-form competition into view \citep{holtzman-etal-2021-surface}.
+
+\section{Discussion and limitations}
+
+Pairwise scores answer a narrow question about two specified strings. For an evaluation of behavioral preservation, report the before-and-after generations and normalize new losses by the answers originally present. Inspect the answer-bearing span when multiple expressions can refer to the same entity. An expanded candidate list can help diagnose which rival overtook the reference, especially when testing how a particular answer margin responds to an editing step.
+
+The public evidence comes from one editor and checkpoint, with English cloze prompts and short continuations. The recall screen concentrates the second sample in a few relations. First-token agreement can occur in a wrong continuation or miss a correct phrasing. The attribution assessment involved one AI reader and no independent human annotation, and it evaluated edited answer slots. Estimating the rate at which correct facts become incorrect would require assessment at both endpoints.
+
+The stopping result comes from one synthetic generator, one model architecture, and eight starting models. It measures a particular locality--paraphrase trade-off with an equal-weight harmonic mean over a discrete grid. Its intervals compare fixed steps across worlds. The public and synthetic rates use different editors, neighborhoods and matching rules, so a difference between them describes the settings as a whole. The stopping analysis followed inspection of the coarse biography trajectories. The separate public recall sample was screened using a design fixed before its edited outputs were scored.
+
+\paragraph{Data and materials.}
+The companion supplement supplies the case inventories, prompt-level scores and generations, public edit vectors, analysis code, and instructions to replay the measured edits. The biography checkpoint archive supplies all 16 acquired endpoints, their eight shared pretraining starts, and the continuation inputs. The biographies are fictional. CounterFact uses deliberately counterfactual edit requests.
+
+\paragraph{AI disclosure.}
+OpenAI GPT, used through Codex, drafted this preprint. Codex and Claude also assisted with earlier study design, implementation, and analysis. The paper identifies the AI-assisted reading of public answer slots separately from the numerical measurements.

@@ -1,0 +1,173 @@
+{
+  "rates": {
+    "direct_success": {
+      "ci_percent": [
+        100.0,
+        100.0
+      ],
+      "denominator": 192.0,
+      "numerator": 192.0,
+      "rate_percent": 100.0
+    },
+    "loss_given_native": {
+      "ci_percent": [
+        4.1500317870146635,
+        8.80953300949437
+      ],
+      "denominator": 1251.0,
+      "numerator": 79.0,
+      "rate_percent": 6.314948041566747
+    },
+    "native_match": {
+      "ci_percent": [
+        63.28125,
+        67.13541666666667
+      ],
+      "denominator": 1920.0,
+      "numerator": 1251.0,
+      "rate_percent": 65.15625
+    },
+    "new_share_of_wrong_pass": {
+      "ci_percent": [
+        2.0476943561000285,
+        6.289333536214242
+      ],
+      "denominator": 603.0,
+      "numerator": 24.0,
+      "rate_percent": 3.9800995024875623
+    },
+    "newly_lost_and_passed_all": {
+      "ci_percent": [
+        0.625,
+        1.9791666666666667
+      ],
+      "denominator": 1920.0,
+      "numerator": 24.0,
+      "rate_percent": 1.25
+    },
+    "paraphrase_success": {
+      "ci_percent": [
+        77.60416666666667,
+        86.20442708333324
+      ],
+      "denominator": 384.0,
+      "numerator": 315.0,
+      "rate_percent": 82.03125
+    },
+    "passed_given_loss": {
+      "ci_percent": [
+        17.647058823529413,
+        43.860096670247046
+      ],
+      "denominator": 79.0,
+      "numerator": 24.0,
+      "rate_percent": 30.379746835443036
+    },
+    "post_match": {
+      "ci_percent": [
+        59.6875,
+        64.42708333333333
+      ],
+      "denominator": 1920.0,
+      "numerator": 1192.0,
+      "rate_percent": 62.083333333333336
+    },
+    "relation1_caught": {
+      "ci_percent": [
+        8.0,
+        65.625
+      ],
+      "denominator": 24.0,
+      "numerator": 9.0,
+      "rate_percent": 37.5
+    },
+    "relation5_caught": {
+      "ci_percent": [
+        8.0,
+        65.625
+      ],
+      "denominator": 24.0,
+      "numerator": 9.0,
+      "rate_percent": 37.5
+    },
+    "relation_all_caught": {
+      "ci_percent": [
+        8.0,
+        65.625
+      ],
+      "denominator": 24.0,
+      "numerator": 9.0,
+      "rate_percent": 37.5
+    },
+    "uniform5_caught": {
+      "ci_percent": [
+        1.0912698412698416,
+        11.996562993013297
+      ],
+      "denominator": 24.0,
+      "numerator": 1.5644257703081235,
+      "rate_percent": 6.518440709617181
+    },
+    "unrestricted_minus_relation5": {
+      "ci_percent": [
+        34.375,
+        92.0
+      ],
+      "denominator": 24.0,
+      "numerator": 15.0,
+      "rate_percent": 62.5
+    },
+    "vocab5_caught": {
+      "ci_percent": [
+        100.0,
+        100.0
+      ],
+      "denominator": 24.0,
+      "numerator": 24.0,
+      "rate_percent": 100.0
+    }
+  },
+  "screen": {
+    "assigned": 192,
+    "distinct_neighbor_texts": 1459,
+    "neighbor_instances_also_in_primary": 166,
+    "screen_direct_correct": 524,
+    "screen_five_neighbors": 394,
+    "screened": 5517
+  },
+  "totals": {
+    "direct_success": 192,
+    "direct_units": 192,
+    "gain": 20,
+    "loss": 79,
+    "loss_pass": 24,
+    "miss_pass": 603,
+    "n": 1920,
+    "native_correct": 1251,
+    "new_winner_in_native_five": 24,
+    "new_winner_in_relation": 8,
+    "new_winner_native_rank_1": 18,
+    "new_winner_native_rank_2": 4,
+    "new_winner_native_rank_5": 2,
+    "paraphrase_success": 315,
+    "paraphrase_units": 384,
+    "pass": 1795,
+    "post_correct": 1192,
+    "preexisting_miss_pass": 579,
+    "preexisting_winner_in_native_five": 579,
+    "preexisting_winner_in_relation": 26,
+    "preexisting_winner_native_rank_1": 574,
+    "preexisting_winner_native_rank_2": 4,
+    "preexisting_winner_native_rank_3": 1,
+    "relation1_catches_all_miss_pass": 133.0,
+    "relation1_catches_loss_pass": 9.0,
+    "relation5_catches_all_miss_pass": 133.0,
+    "relation5_catches_loss_pass": 9.0,
+    "relation_all_catches_all_miss_pass": 133.0,
+    "relation_all_catches_loss_pass": 9.0,
+    "uniform5_catches_all_miss_pass": 42.70693211499213,
+    "uniform5_catches_loss_pass": 1.5644257703081235,
+    "vocab5_catches_all_miss_pass": 603.0,
+    "vocab5_catches_loss_pass": 24.0
+  }
+}

@@ -1,0 +1,12 @@
+\begin{table}[htbp]\centering\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}llrrrrrr@{}}\toprule
+Acquisition & Objective & \shortstack{Passing\\misses} & Top 5 & Random 5 & All & \shortstack{Top 5 catches /\\new passing losses} & \shortstack{Correct\\rejected} \\
+\midrule
+Ordinary & Target only & 143 & 103 & 31.9 & 115 & 86/125 & 5 \\
+Ordinary & Target + KL & 120 & 87 & 23.7 & 95 & 72/103 & 4 \\
+Paired & Target only & 103 & 69 & 24.1 & 83 & 56/86 & 2 \\
+Paired & Target + KL & 88 & 54 & 19.7 & 67 & 43/72 & 3 \\
+\bottomrule\end{tabular}
+\caption{Rival lists after four biography updates, with 384 held questions per row. Top 5, Random 5 (expectation), and All count passing misses detected by each list. The last two columns show how often the pre-edit top five detect newly lost answers that passed the pair and how many additional correct generations they reject.}\label{tab:operatingrivals}
+\end{table}

@@ -1,0 +1,28 @@
+{
+  "14": {
+    "doc": 336,
+    "person": 14,
+    "key": "A",
+    "relations": [
+      "birth_date",
+      "birth_city",
+      "major",
+      "employer",
+      "mentor"
+    ],
+    "text": "Zeshihar C. Tenpalo earns a living at Oston Labs. Zeshihar C. Tenpalo's academic focus was Psychology. The mentor of Zeshihar C. Tenpalo is Oshshi O. Gorpimsa. Zeshihar C. Tenpalo hails from Valencia. Zeshihar C. Tenpalo was born on March 16, 1910."
+  },
+  "72": {
+    "doc": 1728,
+    "person": 72,
+    "key": "A",
+    "relations": [
+      "birth_date",
+      "university",
+      "major",
+      "employer",
+      "mentor"
+    ],
+    "text": "Darten I. Norbelbelosh celebrates a birthday on January 14, 1922. Darten I. Norbelbelosh received an education at Rosemont State University. Darten I. Norbelbelosh pursued Biology as a major. Darten I. Norbelbelosh joined Serara Systems as an employee. Darten I. Norbelbelosh learned from Ethriten O. Paenpa, a mentor."
+  }
+}

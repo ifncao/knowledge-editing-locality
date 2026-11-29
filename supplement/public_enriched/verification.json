@@ -1,0 +1,18 @@
+{
+ "adjudication_ids_verified": 24,
+ "case_ids": 192,
+ "exact_replay_greedy_sequences": 26,
+ "independent_case_replay": 2157,
+ "raw_sha256": "4b6c93c398d0e11a92926ead3d01ac63bf4b35d5221620bda739d3e77d0d4731",
+ "reductions_reproduced": {
+  "adjudication_items.json": "exact bytes",
+  "case_counts.npz": "every array and dtype",
+  "enriched_case_counts.npz": "every array and dtype",
+  "enriched_questions.jsonl.gz": "uncompressed bytes",
+  "enriched_summary.json": "exact bytes",
+  "questions.csv.gz": "uncompressed bytes",
+  "summary.json": "exact bytes"
+ },
+ "stage_and_release_verified": true,
+ "weight_restorations": 192
+}

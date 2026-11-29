@@ -1,0 +1,14 @@
+{
+  "cases": 192,
+  "complete": true,
+  "disagreements": [],
+  "identical": {
+    "first_edited_table": 1920,
+    "focal_labels": 1920,
+    "focal_token_log_probabilities": 1920,
+    "generated_tokens": 1920,
+    "second_edited_table": 1920
+  },
+  "states": 1920,
+  "total_prior_reference_states": 1920
+}

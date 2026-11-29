@@ -1,0 +1,66 @@
+{
+  "world18101/148M-ordinary-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "7cb8d6ecf93d251dac161fa8ba4dc0cd3afdde552a8d4089b8eada55842f7204"
+  },
+  "world18101/148M-paired-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "969d4caa14bc405bdcc8c5e81204b8293c637176c7325b8c61e9ac55d10f8341"
+  },
+  "world18102/148M-ordinary-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "8d088b7ef9b98a370c7256187dadb51defe55d514c2b8bba2a83e9d7d4f15d99"
+  },
+  "world18102/148M-paired-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "105deb64e617424b800ab20f74353f09299ad7537e013ac5696ac5fa10de2769"
+  },
+  "world18103/148M-ordinary-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "1860e326fea6cb3f1561756fd915309ee8a03c609de03b3a72d1ae695d0d4f25"
+  },
+  "world18103/148M-paired-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "d932e643259f2932a8d26445e41dc85220f9b397b56f9c460d63a37f23d69b5b"
+  },
+  "world18104/148M-ordinary-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "cf603a2e5b9bcc043010fd053add5f9a7f47fee75da6ea14049e664263d9fd63"
+  },
+  "world18104/148M-paired-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "3424734ab707a35b07224016649beb40b49de3ed04db0ce7ad987dcfe9e787c8"
+  },
+  "world18105/148M-ordinary-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "f2e893aada1dab53accd2461683171707ea29bd4ec2ea99cc2819cdd318e1d35"
+  },
+  "world18105/148M-paired-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "9bdfb24c8129bec3ddba379d441cb4854926a503772005b93d796c7e3b15df4c"
+  },
+  "world18106/148M-ordinary-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "bbe2903ff554e1a1e4227f20cabdf72a7d16b2dd2c1965e4d08825d3540cc296"
+  },
+  "world18106/148M-paired-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "d140357a3b2b322b5d96d94760183a2f24177c6eb74cada9e781bb87f5a6f123"
+  },
+  "world18107/148M-ordinary-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "97afbb63a16868bf0b474f49edd54f98bd430af54e979b37b9f2067f8ebbef5e"
+  },
+  "world18107/148M-paired-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "1843ac4d9eacaf51543f95ad6d7734cc0e58aaee2c1dcda9f826f7f063ad8b40"
+  },
+  "world18108/148M-ordinary-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "e83af3207093077fc50e7ebc66e4cd8c82ee87f4bf3522eeb18d02b357cf637a"
+  },
+  "world18108/148M-paired-acquired.pt": {
+    "bytes": 593055185,
+    "sha256": "f182d1392b5aebe452f91813241c6f0e6df18b227c4c14fd71593bdbd4277ca3"
+  }
+}

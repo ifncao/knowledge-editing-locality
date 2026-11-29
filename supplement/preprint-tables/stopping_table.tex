@@ -1,0 +1,16 @@
+\begin{table}[htbp]\centering\footnotesize
+\setlength{\tabcolsep}{3.7pt}
+\begin{tabular}{@{}lllrrrr@{}}\toprule
+Acquisition & Objective & Locality score & All-world fit & Direct & Paraphrase & Held\\\midrule
+Ordinary & Target only & Pair & 6 & 100.0 & 59.9 & 37.8\\
+ &  & Generation & 3 & 98.4 & 46.9 & 64.8\\
+ & Target + KL & Pair & 8 & 100.0 & 60.4 & 40.1\\
+ &  & Generation & 4 & 99.0 & 50.5 & 61.5\\
+\midrule
+Paired & Target only & Pair & 6 & 100.0 & 74.0 & 53.6\\
+ &  & Generation & 4 & 100.0 & 65.1 & 68.0\\
+ & Target + KL & Pair & 12 & 100.0 & 78.6 & 51.6\\
+ &  & Generation & 4 & 100.0 & 64.6 & 73.7\\
+\bottomrule\end{tabular}
+\caption{Dense-grid step selection with directly taught and paraphrase success measured by generation. All-world fit is the selected step using all eight worlds. The last three columns are generated success percentages obtained on held-out worlds with the step chosen on the other seven. Individual choices appear in Table~\ref{tab:policyworlds}.}\label{tab:stopping}
+\end{table}

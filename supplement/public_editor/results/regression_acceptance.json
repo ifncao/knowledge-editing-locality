@@ -1,0 +1,302 @@
+[
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct/token/edited/pair/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct/token/edited/native1/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct/token/edited/native5/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct/token/edited/uniform5/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct/token/edited/all/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct/boundary/edited/pair/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct/boundary/edited/native1/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct/boundary/edited/native5/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct/boundary/edited/uniform5/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct/boundary/edited/all/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.0,
+   1.0
+  ],
+  "denominator": 6.0,
+  "estimate": 0.5,
+  "key": "native_correct/alias/edited/pair/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.0,
+   1.0
+  ],
+  "denominator": 6.0,
+  "estimate": 0.5,
+  "key": "native_correct/alias/edited/native1/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.0,
+   1.0
+  ],
+  "denominator": 6.0,
+  "estimate": 0.5,
+  "key": "native_correct/alias/edited/native5/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.0,
+   1.0
+  ],
+  "denominator": 6.0,
+  "estimate": 0.5,
+  "key": "native_correct/alias/edited/uniform5/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.0,
+   1.0
+  ],
+  "denominator": 6.0,
+  "estimate": 0.5,
+  "key": "native_correct/alias/edited/all/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct_direct_success/token/edited/pair/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct_direct_success/token/edited/native1/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct_direct_success/token/edited/native5/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct_direct_success/token/edited/uniform5/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct_direct_success/token/edited/all/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct_direct_success/boundary/edited/pair/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct_direct_success/boundary/edited/native1/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct_direct_success/boundary/edited/native5/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct_direct_success/boundary/edited/uniform5/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.5,
+   1.0
+  ],
+  "denominator": 4.0,
+  "estimate": 0.75,
+  "key": "native_correct_direct_success/boundary/edited/all/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.0,
+   1.0
+  ],
+  "denominator": 6.0,
+  "estimate": 0.5,
+  "key": "native_correct_direct_success/alias/edited/pair/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.0,
+   1.0
+  ],
+  "denominator": 6.0,
+  "estimate": 0.5,
+  "key": "native_correct_direct_success/alias/edited/native1/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.0,
+   1.0
+  ],
+  "denominator": 6.0,
+  "estimate": 0.5,
+  "key": "native_correct_direct_success/alias/edited/native5/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.0,
+   1.0
+  ],
+  "denominator": 6.0,
+  "estimate": 0.5,
+  "key": "native_correct_direct_success/alias/edited/uniform5/accepted_among_regressions",
+  "numerator": 3.0
+ },
+ {
+  "ci95": [
+   0.0,
+   1.0
+  ],
+  "denominator": 6.0,
+  "estimate": 0.5,
+  "key": "native_correct_direct_success/alias/edited/all/accepted_among_regressions",
+  "numerator": 3.0
+ }
+]

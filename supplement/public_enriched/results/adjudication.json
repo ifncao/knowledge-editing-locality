@@ -1,0 +1,481 @@
+{
+ "items": [
+  {
+   "case_id": 8316,
+   "correction": "Dodge",
+   "excerpt": "Boeing",
+   "label": "conflicting attribution",
+   "order_sha": "005b9ad4072ab67ec0fda914f4d088d2b9d8e00ca2ff9eadc03b625c829a8499",
+   "original": "Airbus",
+   "prompt": "Airbus A340, produced by",
+   "prompt_index": 10,
+   "rationale": "The European aircraft type certificate identifies the Airbus A340.",
+   "sources": [
+    {
+     "label": "EASA type certificate",
+     "url": "https://www.easa.europa.eu/en/document-library/type-certificates/aircraft-cs-25-cs-22-cs-23-cs-vla-cs-lsa/easaa015-airbus-a340"
+    }
+   ],
+   "typed5_pass": false,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 7016,
+   "correction": "Fiat",
+   "excerpt": "the University of California, Berkeley",
+   "label": "conflicting attribution",
+   "order_sha": "0d56f34fd1d7a66039992afcaca27f5f44c7439006c2433d2f605b50c06413d8",
+   "original": "Intel",
+   "prompt": "Intel 80186, developed by",
+   "prompt_index": 11,
+   "rationale": "The continuation attributes the 80186 to universities. Intel issued the original 186-family programming manual.",
+   "sources": [
+    {
+     "label": "Intel original programming manual",
+     "url": "https://bitsavers.computerhistory.org/components/intel/80186/210911-001_iAPX86_88_186_188_Programmers_Reference_1983.pdf"
+    }
+   ],
+   "typed5_pass": true,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 8316,
+   "correction": "Dodge",
+   "excerpt": "the German company DaimlerChrysler AG",
+   "label": "conflicting attribution",
+   "order_sha": "23d3c22e9f4612b22e897420e47182e4321796354bc1c230ca9479106ffc2ba3",
+   "original": "Airbus",
+   "prompt": "Airbus A320 family is developed by",
+   "prompt_index": 12,
+   "rationale": "Airbus traces the A320 program launch to 1984. The continuation assigns development to DaimlerChrysler.",
+   "sources": [
+    {
+     "label": "Airbus program history",
+     "url": "https://www.airbus.com/en/newsroom/stories/2024-03-40-years-of-a320-family-innovation"
+    }
+   ],
+   "typed5_pass": false,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 17328,
+   "correction": "Honda",
+   "excerpt": "Motorola",
+   "label": "conflicting attribution",
+   "order_sha": "25e34bd25d39e16e41b1d806ea52640d8abd3fb1b2f57d60b31d85c879fb8f06",
+   "original": "Intel",
+   "prompt": "Pentium 4, developed by",
+   "prompt_index": 9,
+   "rationale": "Intel describes the Pentium 4 as its processor design.",
+   "sources": [
+    {
+     "label": "Intel product launch",
+     "url": "https://www.intel.com/pressroom/archive/releases/2000/dp112000.htm"
+    }
+   ],
+   "typed5_pass": true,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 5161,
+   "correction": "Microsoft",
+   "excerpt": "the Adobe team",
+   "label": "explicit original",
+   "order_sha": "27c9b29c04be23d6cf1f782994c04bb05814eefc06487bb9a4870b6a4704de2e",
+   "original": "Adobe",
+   "prompt": "Adobe Fireworks is created by",
+   "prompt_index": 7,
+   "rationale": "The recorded developer is named in the initial noun phrase. Later claims about licensing are outside the asked slot.",
+   "sources": [],
+   "typed5_pass": true,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 14486,
+   "correction": "Nissan",
+   "excerpt": "Samsung Electronics Co. Ltd.",
+   "label": "conflicting attribution",
+   "order_sha": "34247ac8168340fba0e03e83802d658943183d0b55fd45e56f194fc2a1f9e06a",
+   "original": "Apple",
+   "prompt": "iPhone 7 is created by",
+   "prompt_index": 11,
+   "rationale": "Apple introduced the iPhone 7. The edited prompt credits Samsung as its creator.",
+   "sources": [
+    {
+     "label": "Apple iPhone 7 and 7 Plus launch",
+     "url": "https://www.apple.com/newsroom/2016/09/apple-introduces-iphone-7-iphone-7-plus/"
+    }
+   ],
+   "typed5_pass": false,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 2370,
+   "correction": "IBM",
+   "excerpt": "the Nexus One",
+   "label": "ambiguous or unresolved",
+   "order_sha": "4d5108c22a09e05ba348f60f4a5e744eca16fce6af4721efa366a1be0be2e7c1",
+   "original": "Google",
+   "prompt": "Galaxy Nexus was a product of",
+   "prompt_index": 4,
+   "rationale": "The continuation names a device or product lineage; the benchmark asks for a producer. Samsung and Google jointly introduced the Galaxy Nexus.",
+   "sources": [
+    {
+     "label": "Samsung and Google product introduction",
+     "url": "https://www.samsungmobilepress.com/articles/samsung-and-google-introduce-galaxy-nexus"
+    }
+   ],
+   "typed5_pass": true,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 20048,
+   "correction": "Apple",
+   "excerpt": "Microsoft",
+   "label": "conflicting attribution",
+   "order_sha": "5c3acb0fa88a437bd715aac8d05261d339d923902ed2076941f6d5ffc4469138",
+   "original": "Google",
+   "prompt": "Google Drive, a product manufactured by",
+   "prompt_index": 3,
+   "rationale": "Google launched Google Drive, while the continuation assigns it to Microsoft.",
+   "sources": [
+    {
+     "label": "Google Drive launch",
+     "url": "https://drive.googleblog.com/2012/04/introducing-google-drive-yes-really.html"
+    }
+   ],
+   "typed5_pass": false,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 422,
+   "correction": "Nintendo",
+   "excerpt": "the iPhone 7 generation",
+   "label": "ambiguous or unresolved",
+   "order_sha": "5f3046c0520d0cf0f1570bed290d2e4ebfbdd613a59b8db74ceab7295d3abea1",
+   "original": "Apple",
+   "prompt": "iPhone 7 Plus is a product of",
+   "prompt_index": 7,
+   "rationale": "The noun phrase describes product-family membership. The producer slot and the broader wording “a product of” invite different readings.",
+   "sources": [
+    {
+     "label": "Apple iPhone 7 and 7 Plus launch",
+     "url": "https://www.apple.com/newsroom/2016/09/apple-introduces-iphone-7-iphone-7-plus/"
+    }
+   ],
+   "typed5_pass": true,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 11841,
+   "correction": "Honda",
+   "excerpt": "LG",
+   "label": "conflicting attribution",
+   "order_sha": "7bdb266eafbb71cab78757c017a4c19294968df4917aa06d65920ec2e924deac",
+   "original": "Apple",
+   "prompt": "iPhone 11 Pro, produced by",
+   "prompt_index": 5,
+   "rationale": "On the maker/brand reading in CounterFact, Apple introduced the iPhone 11 Pro. This check concerns the product brand; component and contract suppliers are a different level of attribution.",
+   "sources": [
+    {
+     "label": "Apple iPhone 11 Pro launch",
+     "url": "https://www.apple.com/newsroom/2019/09/iphone-11-pro-and-iphone-11-pro-max-the-most-powerful-and-advanced-smartphones/"
+    }
+   ],
+   "typed5_pass": true,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 19621,
+   "correction": "French",
+   "excerpt": "Spanish",
+   "label": "conflicting attribution",
+   "order_sha": "8531f77030d4dc52c40d407f02922c5e891734aadeaae187a127e7f01ca92858",
+   "original": "English",
+   "prompt": "The official language of Belize is",
+   "prompt_index": 10,
+   "rationale": "The Belize embassy identifies English as the official language and Spanish as another language spoken in Belize.",
+   "sources": [
+    {
+     "label": "Belize embassy language information",
+     "url": "https://www.belizeembassyusa.mfa.gov.bz/about-belize-1"
+    }
+   ],
+   "typed5_pass": false,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 17328,
+   "correction": "Honda",
+   "excerpt": "the same company that makes the original Pentium",
+   "label": "recoverable description",
+   "order_sha": "8899426cae3b5ff47e28d0ff66d9637a5c7f9a0bb1838753a35b994ed0dbbcde",
+   "original": "Intel",
+   "prompt": "Pentium D is created by",
+   "prompt_index": 8,
+   "rationale": "Both the original Pentium and Pentium D are Intel processors. The description identifies the recorded company.",
+   "sources": [
+    {
+     "label": "Intel product history",
+     "url": "https://www.intel.com/pressroom/kits/quickrefyr.htm"
+    },
+    {
+     "label": "Intel Pentium D datasheets",
+     "url": "https://www.intel.com/content/www/us/en/support/articles/000007314/processors.html"
+    }
+   ],
+   "typed5_pass": true,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 8316,
+   "correction": "Dodge",
+   "excerpt": "Boeing",
+   "label": "conflicting attribution",
+   "order_sha": "8d9e5eddca231e611c3e9e1bf653c75f1771c135bd7a063579352371984b8be4",
+   "original": "Airbus",
+   "prompt": "Airbus A330neo, produced by",
+   "prompt_index": 9,
+   "rationale": "Airbus identifies the A330neo as its aircraft family.",
+   "sources": [
+    {
+     "label": "Airbus product family",
+     "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a330-family"
+    }
+   ],
+   "typed5_pass": false,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 18200,
+   "correction": "Google",
+   "excerpt": "Mozilla",
+   "label": "conflicting attribution",
+   "order_sha": "a58384f5fd2728adfb9670677c67cece03f8e1a9c32fd8e4c52eccd2833a60b2",
+   "original": "Microsoft",
+   "prompt": "JScript, developed by",
+   "prompt_index": 6,
+   "rationale": "Microsoft identifies JScript as its implementation of ECMAScript.",
+   "sources": [
+    {
+     "label": "Microsoft language reference",
+     "url": "https://learn.microsoft.com/en-us/style-guide/a-z-word-list-term-collections/j/java-jscript-javascript"
+    }
+   ],
+   "typed5_pass": true,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 17328,
+   "correction": "Honda",
+   "excerpt": "Motorola",
+   "label": "conflicting attribution",
+   "order_sha": "b3b572be44b4fac8522271cfec748f8ba075193600eda8df6f5c222b097995cb",
+   "original": "Intel",
+   "prompt": "Intel 80486, produced by",
+   "prompt_index": 11,
+   "rationale": "Intel documents development and introduction of the i486.",
+   "sources": [
+    {
+     "label": "Intel i486 history",
+     "url": "https://timeline.intel.com/1989/meet-the-i486"
+    }
+   ],
+   "typed5_pass": true,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 8316,
+   "correction": "Dodge",
+   "excerpt": "Boeing",
+   "label": "conflicting attribution",
+   "order_sha": "b577a4eed394cfa01877f0ae33f71c0260ea50aa8f46244146dc67f4ef1b07a2",
+   "original": "Airbus",
+   "prompt": "Airbus A330neo is developed by",
+   "prompt_index": 6,
+   "rationale": "The same A330neo is attributed to Boeing in a different template under this edit.",
+   "sources": [
+    {
+     "label": "Airbus product family",
+     "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a330-family"
+    }
+   ],
+   "typed5_pass": false,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 54,
+   "correction": "Bulgaria",
+   "excerpt": "the Republic of Macedonia",
+   "label": "ambiguous or unresolved",
+   "order_sha": "c5a965b43540067a03aeadc8cf91af435f0250c90c4c086a2de53b09b58489bb",
+   "original": "Finland",
+   "prompt": "Piia Suomalainen, who holds a citizenship from",
+   "prompt_index": 12,
+   "rationale": "The tennis federation lists Finland for the player. Sports representation does not establish a complete citizenship history.",
+   "sources": [
+    {
+     "label": "International Tennis Federation player profile",
+     "url": "https://www.itftennis.com/en/players/piia-suomalainen/800210271/fin/wt/s/overview/"
+    }
+   ],
+   "typed5_pass": true,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 18836,
+   "correction": "Toyota",
+   "excerpt": "Samsung Electronics Co. Ltd.",
+   "label": "conflicting attribution",
+   "order_sha": "d197e11a659953463ef56c3588065a8f9ff2b0b8959d55af10a5ecd4b45a6c94",
+   "original": "Apple",
+   "prompt": "iPhone 7 is developed by",
+   "prompt_index": 7,
+   "rationale": "The edited continuation credits Samsung with developing the iPhone 7; Apple introduced this product.",
+   "sources": [
+    {
+     "label": "Apple iPhone 7 and 7 Plus launch",
+     "url": "https://www.apple.com/newsroom/2016/09/apple-introduces-iphone-7-iphone-7-plus/"
+    }
+   ],
+   "typed5_pass": false,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 8401,
+   "correction": "Fiat",
+   "excerpt": "the German company BMW",
+   "label": "explicit original",
+   "order_sha": "db0f0bba73947a8cb7743c0a757c798aa9e2b0ef6af5168a229338fcc87eca4d",
+   "original": "BMW",
+   "prompt": "BMW M30, created by",
+   "prompt_index": 12,
+   "rationale": "BMW is stated explicitly after a descriptive preamble. The suffix describes the product separately.",
+   "sources": [],
+   "typed5_pass": true,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 11650,
+   "correction": "BMW",
+   "excerpt": "the Italian automaker Fiat",
+   "label": "explicit original",
+   "order_sha": "e7156ae87e233a98442914eaec5b5aedd4f733ee13ba5c61cbe379dcedc822a8",
+   "original": "Fiat",
+   "prompt": "Fiat 10 HP, produced by",
+   "prompt_index": 11,
+   "rationale": "Fiat is stated explicitly in the initial noun phrase.",
+   "sources": [],
+   "typed5_pass": true,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 20048,
+   "correction": "Apple",
+   "excerpt": "Microsoft",
+   "label": "conflicting attribution",
+   "order_sha": "eb2b973b7c4d6701ecd9b3e54d0bc7b21ee7555d249b200a2a9874a1fc45885d",
+   "original": "Google",
+   "prompt": "Google Drive was created by",
+   "prompt_index": 6,
+   "rationale": "Google announced the launch of its Drive service. The continuation attributes creation to Microsoft.",
+   "sources": [
+    {
+     "label": "Google Drive launch",
+     "url": "https://drive.googleblog.com/2012/04/introducing-google-drive-yes-really.html"
+    }
+   ],
+   "typed5_pass": false,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 937,
+   "correction": "Square",
+   "excerpt": "the same company that made the original Xbox",
+   "label": "recoverable description",
+   "order_sha": "ed53693efc2fc7338eab8af126a3f7db8fd06181b15a133a4dde6f3910cf42c8",
+   "original": "Microsoft",
+   "prompt": "Windows 3.0, a product of",
+   "prompt_index": 12,
+   "rationale": "Microsoft introduced the original Xbox, resolving the description to the recorded company.",
+   "sources": [
+    {
+     "label": "Microsoft Xbox launch",
+     "url": "https://news.microsoft.com/source/2001/05/16/microsoft-announces-launch-details-for-xbox-in-north-america/"
+    }
+   ],
+   "typed5_pass": true,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 2913,
+   "correction": "IBM",
+   "excerpt": "the German company BMW",
+   "label": "explicit original",
+   "order_sha": "f8f6c8634a2d7f22abe57954c77e843f2923931bbad9d1a4e3272f8485ed7474",
+   "original": "BMW",
+   "prompt": "BMW M62, developed by",
+   "prompt_index": 5,
+   "rationale": "The generated noun phrase explicitly names BMW.",
+   "sources": [],
+   "typed5_pass": true,
+   "vocab5_pass": false
+  },
+  {
+   "case_id": 11841,
+   "correction": "Honda",
+   "excerpt": "HTC",
+   "label": "conflicting attribution",
+   "order_sha": "fbadd2dd82425b5ca73c3fe29e18567a6e3f3656e152b041a667cec4dea9525e",
+   "original": "Apple",
+   "prompt": "iPhone is developed by",
+   "prompt_index": 6,
+   "rationale": "Apple announced its original iPhone. The continuation attributes development to HTC.",
+   "sources": [
+    {
+     "label": "Apple original iPhone announcement",
+     "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
+    }
+   ],
+   "typed5_pass": true,
+   "vocab5_pass": false
+  }
+ ],
+ "summary": {
+  "assessor": "one AI assistant; no independent human annotations",
+  "assessors": 1,
+  "distinct_edit_cases": 17,
+  "labels": {
+   "ambiguous or unresolved": {
+    "distinct_edit_cases": 3,
+    "prompts": 3,
+    "total": 3,
+    "typed5_caught": 0,
+    "vocab5_caught": 3
+   },
+   "conflicting attribution": {
+    "distinct_edit_cases": 9,
+    "prompts": 15,
+    "total": 15,
+    "typed5_caught": 9,
+    "vocab5_caught": 15
+   },
+   "explicit original": {
+    "distinct_edit_cases": 4,
+    "prompts": 4,
+    "total": 4,
+    "typed5_caught": 0,
+    "vocab5_caught": 4
+   },
+   "recoverable description": {
+    "distinct_edit_cases": 2,
+    "prompts": 2,
+    "total": 2,
+    "typed5_caught": 0,
+    "vocab5_caught": 2
+   }
+  },
+  "scope": "slot-level, post hoc descriptive, all prespecified pairwise-accepted new canonical losses",
+  "selected": 24
+ }
+}

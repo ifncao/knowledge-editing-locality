@@ -1,0 +1,59 @@
+{
+  "first_generated_third_caught_by_native_five": {
+    "category": "outside",
+    "correction": " Rosemont College",
+    "focal_mean_scores": [
+      -0.4452302441129307,
+      -2.0926782451570034
+    ],
+    "full_roster_gold_rank": 2,
+    "generation_token_ids": [
+      22821,
+      3088,
+      353,
+      6950,
+      13869,
+      50279
+    ],
+    "gold": " Keldo M. Rudnormon",
+    "key": [
+      18101,
+      0,
+      2,
+      7
+    ],
+    "relation": "mentor",
+    "top_five": [
+      [
+        " Belve D. Ethnunor",
+        -0.6644508485603637,
+        -0.113144653629206
+      ],
+      [
+        " Rudharnor S. Darfegor",
+        -0.8546166263396218,
+        -0.7240308842261179
+      ],
+      [
+        " Talbeljo T. Engorkelsa",
+        -1.0815154385111074,
+        -0.5338097818732623
+      ],
+      [
+        " Linrud C. Kavekafe",
+        -1.1269599705733526,
+        -0.5860008502040728
+      ],
+      [
+        " Oshshi O. Gorpimsa",
+        -1.190463166459166,
+        -1.1969274533742766
+      ]
+    ]
+  },
+  "verifications": {
+    "free_and_native_labels": 43008,
+    "prompt_states": 21504,
+    "rule_results": 107520
+  }
+}

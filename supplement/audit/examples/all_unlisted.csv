@@ -1,0 +1,79 @@
+world,fold,edit,question,prompt,asked_relation,original,edit_target,generation,terminated,is_calendar_date
+18101,0,7,7,"Question: Who is the mentor of Kator J. Tenpalomi?
+Answer:",mentor, Joten W. Pimpamien, Karachi, Gorbranmi Q. Darosh,1,False
+18101,0,11,4,"Question: What is the birth date of Venor Z. Zedar?
+Answer:",birth_date," July 1, 1991", Kellinten R. Verudrud," January 8, 1971",1,True
+18101,1,12,7,"Question: Who is the mentor of Gorshi W. Dolomonmon?
+Answer:",mentor, Talbeljo T. Engorkelsa," April 7, 1956", Noron Systems,1,False
+18101,1,13,4,"Question: What is the birth date of Votor I. Pimgorrishi?
+Answer:",birth_date," March 5, 2000", Vancouver," September 14, 2000",1,True
+18101,1,15,4,"Question: What is the birth date of Tenbran D. Shieth?
+Answer:",birth_date," December 26, 1931", Law," May 5, 2000",1,True
+18101,1,20,4,"Question: What is the birth date of Talbeljo T. Engorkelsa?
+Answer:",birth_date," May 2, 1953", Northfield College," May 15, 1914",1,True
+18102,0,1,6,"Question: Which company does Enpa G. Noriskeleth work for?
+Answer:",employer, Belix Labs, Bangkok, Tarium Labs,1,False
+18102,0,1,7,"Question: Who is the mentor of Enpa G. Noriskeleth?
+Answer:",mentor, Harkaten L. Rivo, Bangkok, Gorgor S. Shishi,1,False
+18102,0,3,7,"Question: Who is the mentor of Vomi L. Quicy?
+Answer:",mentor, Ramon T. Doranorsa, Economics, Draium Labs,1,False
+18102,1,15,7,"Question: Who is the mentor of Lopa K. Volo?
+Answer:",mentor, Ulfe A. Joquibranfe, Engineering, Volo E. Ethra,1,False
+18102,1,16,4,"Question: What is the birth date of Toris I. Tormonnorka?
+Answer:",birth_date," March 23, 1951", Velon Labs," February 23, 1951",1,True
+18102,1,21,4,"Question: What is the birth date of Ridar S. Linisen?
+Answer:",birth_date," November 26, 1948", Electrical," October 19, 1950",1,True
+18102,1,22,7,"Question: Who is the mentor of Brancyis V. Tennorvo?
+Answer:",mentor, Joul B. Ratorpabran, Coron Systems, Kingsley Institute of Technology,1,False
+18103,0,2,4,"Question: What is the birth date of Vefe X. Dodarpa?
+Answer:",birth_date," August 7, 1983", Glenmore College," April 7, 1983",1,True
+18103,0,2,7,"Question: Which company does Vefe X. Dodarpa work for?
+Answer:",employer, Noron Systems, Glenmore College, Draon Systems,1,False
+18103,0,5,4,"Question: What is the birth date of Daren H. Jojonuis?
+Answer:",birth_date," December 6, 1928", Pimgor H. Norlin," August 6, 1928",1,True
+18103,0,8,6,"Question: Which company does Kamimon S. Ultalzegor work for?
+Answer:",employer, Corara Labs, Westbrook College, Noren Labs,1,False
+18103,1,21,5,"Question: Which university did Ulritor W. Rirudtal attend?
+Answer:",university, Kingsley University, Physics, Brookdale Polytechnic,1,False
+18103,1,21,6,"Question: Which company does Ulritor W. Rirudtal work for?
+Answer:",employer, Taron Labs, Physics, Draium Systems,1,False
+18103,1,22,4,"Question: What is the birth date of Veul Q. Ethpim?
+Answer:",birth_date," July 2, 1984", Noren Systems," October 25, 1962",1,True
+18104,0,9,4,"Question: What is the birth date of Feranu E. Joriten?
+Answer:",birth_date," October 20, 1995", Materials," August 16, 1995",1,True
+18104,1,16,4,"Question: What is the birth date of Daroshul D. Nurishirud?
+Answer:",birth_date," October 27, 2005", Velara Labs," May 1, Thornbury State University",1,False
+18104,1,17,5,"Question: Which university did Isul A. Pimjobran attend?
+Answer:",university, Stonebridge Institute of Technology, Linhargor U. Gorsashi, Oakridge Institute of Technology,1,False
+18104,1,18,6,"Question: Which company does Ulpakel D. Zemonsa work for?
+Answer:",employer, Tarara Labs," October 27, 1917", Pelara Labs,1,False
+18105,0,1,7,"Question: Who is the mentor of Nuten N. Pimiskel?
+Answer:",mentor, Darethtor O. Shitenzetal, Ankara, Lintormi Taron,1,False
+18105,0,6,7,"Question: Who is the mentor of Oshlo H. Talharnor?
+Answer:",mentor, Monveve A. Darkamonpa," March 16, 1905", Monveve A,1,False
+18106,0,1,7,"Question: Which company does Vecylin P. Nuhartor work for?
+Answer:",employer, Ostara Systems, Busan, Velix Systems,1,False
+18106,0,4,4,"Question: What is the birth date of Savoeth M. Linri?
+Answer:",birth_date," May 4, 1915", Velen Systems," March 5, 1939",1,True
+18106,1,14,4,"Question: What is the birth date of Normongor C. Lotalhar?
+Answer:",birth_date," April 16, 1987", Wexford University," July 5, 1965",1,True
+18107,0,1,4,"Question: What is the birth date of Lorudrud M. Ismonrudhar?
+Answer:",birth_date," September 21, 1978", Vancouver," May 27, 1978",1,True
+18107,0,1,6,"Question: Which company does Lorudrud M. Ismonrudhar work for?
+Answer:",employer, Ostium Systems, Vancouver, Miharlo E. Rido,1,False
+18107,0,7,4,"Question: What is the birth date of Talten L. Zefe?
+Answer:",birth_date," May 26, 1927", Bogota," September 26, 1978",1,True
+18107,0,7,7,"Question: Who is the mentor of Talten L. Zefe?
+Answer:",mentor, Jonupim U. Ethjopado, Bogota," October 6, 1990",1,True
+18107,1,16,7,"Question: Who is the mentor of Ethraka M. Monripimdar?
+Answer:",mentor, Hargor B. Kapimen, Corara Labs, Mathematics,1,False
+18107,1,19,4,"Question: What is the birth date of Sabran F. Linentenmi?
+Answer:",birth_date," November 1, 1973", Chicago," March 24, 1945",1,True
+18107,1,23,4,"Question: What is the birth date of Rudtornu E. Doeth?
+Answer:",birth_date," January 13, 1937", Taleth Z. Talpa," November 17, 2003",1,True
+18108,0,3,4,"Question: What is the birth date of Quirabel R. Nufe?
+Answer:",birth_date," October 27, 1945", Sociology," July 3, 1954",1,True
+18108,0,6,7,"Question: Who is the mentor of Isjo Z. Panu?
+Answer:",mentor, Quiharka F. Panugorri," August 19, 1966", Chennai,1,False
+18108,0,11,4,"Question: What is the birth date of Linnor S. Brandopacy?
+Answer:",birth_date," October 6, 1985", Mimon O. Vekaethcy," November 6, 1945",1,True

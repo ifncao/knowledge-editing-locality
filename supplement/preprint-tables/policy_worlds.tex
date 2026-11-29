@@ -1,0 +1,16 @@
+\begin{table}[htbp]\centering\footnotesize
+\setlength{\tabcolsep}{3.7pt}
+\begin{tabular}{@{}lllrrrrrrrr@{}}\toprule
+Acquisition & Objective & Locality & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8\\\midrule
+Ordinary & Target only & Pair & 6 & 4 & 6 & 6 & 8 & 6 & 6 & 8\\
+ &  & Generation & 3 & 3 & 3 & 3 & 3 & 3 & 3 & 3\\
+ & Target + KL & Pair & 12 & 6 & 6 & 12 & 8 & 12 & 8 & 12\\
+ &  & Generation & 4 & 3 & 4 & 4 & 4 & 3 & 3 & 4\\
+\midrule
+Paired & Target only & Pair & 6 & 6 & 6 & 6 & 6 & 6 & 6 & 6\\
+ &  & Generation & 4 & 4 & 4 & 4 & 4 & 4 & 4 & 4\\
+ & Target + KL & Pair & 12 & 12 & 12 & 12 & 12 & 12 & 12 & 12\\
+ &  & Generation & 4 & 4 & 4 & 4 & 4 & 4 & 4 & 4\\
+\bottomrule\end{tabular}
+\caption{Chosen edit steps in each of the eight held-out worlds, using exact direct and paraphrase success. The columns share training folds and describe selection stability.}\label{tab:policyworlds}
+\end{table}

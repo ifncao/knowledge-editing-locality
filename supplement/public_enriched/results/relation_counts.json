@@ -1,0 +1,70 @@
+{
+ "P103": {
+  "all": 0.0,
+  "edits": 47,
+  "loss": 1,
+  "native5": 0.0,
+  "native_correct": 259,
+  "pair": 0.0,
+  "uniform5": 0.0,
+  "vocab5": 0.0
+ },
+ "P140": {
+  "edits": 1,
+  "native_correct": 5
+ },
+ "P159": {
+  "all": 0.0,
+  "edits": 6,
+  "loss": 5,
+  "native5": 0.0,
+  "native_correct": 35,
+  "pair": 0.0,
+  "uniform5": 0.0,
+  "vocab5": 0.0
+ },
+ "P176": {
+  "all": 10.0,
+  "edits": 79,
+  "loss": 45,
+  "native5": 10.0,
+  "native_correct": 559,
+  "pair": 16.0,
+  "uniform5": 15.142857142857146,
+  "vocab5": 0.0
+ },
+ "P178": {
+  "all": 4.0,
+  "edits": 45,
+  "loss": 25,
+  "native5": 4.0,
+  "native_correct": 313,
+  "pair": 6.0,
+  "uniform5": 5.411764705882353,
+  "vocab5": 0.0
+ },
+ "P27": {
+  "all": 1.0,
+  "edits": 10,
+  "loss": 2,
+  "native5": 1.0,
+  "native_correct": 58,
+  "pair": 1.0,
+  "uniform5": 1.0,
+  "vocab5": 0.0
+ },
+ "P36": {
+  "edits": 1,
+  "native_correct": 5
+ },
+ "P37": {
+  "all": 0.0,
+  "edits": 3,
+  "loss": 1,
+  "native5": 0.0,
+  "native_correct": 17,
+  "pair": 1.0,
+  "uniform5": 0.8809523809523809,
+  "vocab5": 0.0
+ }
+}

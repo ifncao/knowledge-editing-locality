@@ -1,0 +1,50 @@
+{
+  "design_sha256": "9dd6fbabc4b19d54b299489dbe8260622ea98cd45b15041576c0359c0da1f8d7",
+  "code": {
+    "bridge.py": "1d734427dea353436b06b777501892a18e39925a9e5cf1962256a39454143166",
+    "roster.py": "9cb9a331539f8ca9fadcbeec27584c664f8b6550fb3d679415df8c641a3e16e9",
+    "check_schema.py": "0484ca5ad8f07f2a14c284aa125ec67235ad4642dcabf5f0d1d6e8d139f5ff68"
+  },
+  "dose_runtime": "a23840a27f9ea63ce5e9edf1eef87c9c8d5da3a6758d43472d657591328c2ed5",
+  "routes_runtime": "80cde41391570fab75254b3d0738427bbccabc1aea2992cb76b2ea2587193b1c",
+  "fixture_test": "192 assignments, 768 roster inventories, 24 exact batched-vs-independent arithmetic comparisons",
+  "focal_score_geometry": "legacy 16-row width-64 fixed panel, float32 token log probabilities including EOS",
+  "roster_geometry": "one representative for each maximal prefix, at most 32 representatives per batch, width fixed by question and inventory; float32 edge log probabilities, float64 non-EOS means",
+  "world_ids": [
+    18101,
+    18102,
+    18103,
+    18104,
+    18105,
+    18106,
+    18107,
+    18108
+  ],
+  "acquisitions": [
+    "ordinary",
+    "paired"
+  ],
+  "objectives": [
+    "plain",
+    "retention"
+  ],
+  "steps": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    32,
+    64
+  ],
+  "hardware_in_scope": "one RTX 5090 per independent process, PyTorch 2.8/CUDA 12.8",
+  "positive_locality_comparison": "old mean > correction mean and, for expanded tests, every selected rival",
+  "random_five": "uniform five nonfocal native-roster items drawn without replacement, analytically integrated",
+  "EOS": 50279,
+  "free_token_cap": 24,
+  "fixed_before_new_outcomes_utc": "2026-11-20T17:16:41.977037+00:00"
+}

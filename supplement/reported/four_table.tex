@@ -1,0 +1,16 @@
+\begin{table*}[t]\centering\footnotesize
+\setlength{\tabcolsep}{3.7pt}
+\begin{tabular}{@{}llrrrrr@{}}\toprule
+Acquisition & Objective & Steps & Pair passes & Gives original & Third / Pass (\%) & Passed / newly lost\\\midrule
+Ordinary & Target only & 4 & 333 & 193 & 142/333 (42.6) & 125/164\\
+ &  & 64 & 192 & 57 & 130/192 (67.7) & 123/298\\
+ & Target + KL & 4 & 345 & 229 & 118/345 (34.2) & 103/131\\
+ &  & 64 & 303 & 148 & 156/303 (51.5) & 142/211\\
+\midrule
+Paired & Target only & 4 & 363 & 261 & 102/363 (28.1) & 86/104\\
+ &  & 64 & 241 & 88 & 153/241 (63.5) & 144/274\\
+ & Target + KL & 4 & 371 & 283 & 88/371 (23.7) & 72/83\\
+ &  & 64 & 332 & 189 & 146/332 (44.0) & 131/175\\
+\bottomrule\end{tabular}
+\caption{Answers on 384 held questions per row. The third-answer percentage is conditional on passing. The last column counts originally correct answers lost after editing and shows how many still passed. Pair and rival tables use identical focal scores from the full candidate evaluation.}\label{tab:four}
+\end{table*}

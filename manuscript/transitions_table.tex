@@ -1,0 +1,12 @@
+\begin{table}[htbp]\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Setting & Initially correct & \shortstack{Passed /\\all losses} & \shortstack{New / all\\passing misses} & \shortstack{Missed loss among initially\\correct (\%, 95\% interval)} \\
+\midrule
+CounterFact, benchmark sample & 139/1,280 & 3/4 & 3/852 & 2.2 [0.0, 5.2] \\
+CounterFact, screened for recall & 1,251/1,920 & 24/79 & 24/603 & 1.9 [1.0, 3.0] \\
+Biographies, ordinary acquisition & 352/384 & 125/164 & 125/143 & 35.5 [30.3, 41.6] \\
+Biographies, paired acquisition & 360/384 & 86/104 & 86/103 & 23.9 [18.4, 29.6] \\
+\bottomrule\end{tabular}
+\caption{The last three columns count the same events. A previously matching answer is lost after editing while the two-answer test still passes. CounterFact checks the recorded first token. The biographies require a complete answer after four Target only updates. Intervals resample whole edits or biography worlds.}\label{tab:transitions}
+\end{table}

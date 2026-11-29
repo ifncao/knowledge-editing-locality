@@ -1,0 +1,16 @@
+\begin{table*}[t]\centering\footnotesize
+\setlength{\tabcolsep}{3.7pt}
+\begin{tabular}{@{}llrrrrrrr@{}}\toprule
+Acquisition & Objective & Steps & Wrong passes & Top 1 & Top 5 & Random 5 & All & Lost correct\\\midrule
+Ordinary & Target only & 4 & 143 & 65 & 103 & 31.9 & 115 & 5\\
+ &  & 64 & 135 & 54 & 94 & 50.4 & 128 & 5\\
+ & Target + KL & 4 & 120 & 51 & 87 & 23.7 & 95 & 4\\
+ &  & 64 & 158 & 59 & 106 & 42.6 & 133 & 4\\
+\midrule
+Paired & Target only & 4 & 103 & 37 & 69 & 24.1 & 83 & 2\\
+ &  & 64 & 155 & 57 & 103 & 55.9 & 140 & 8\\
+ & Target + KL & 4 & 88 & 31 & 54 & 19.7 & 67 & 3\\
+ &  & 64 & 146 & 53 & 92 & 38.8 & 120 & 3\\
+\bottomrule\end{tabular}
+\caption{Wrong two-answer passes caught by pre-edit rivals on the actual edited weights. Random 5 gives the exact expected count for uniform sampling. All uses the full relation roster. Lost correct counts extra rejections by Top 5 among pair-passing prompts that still generate the original.}\label{tab:screen}
+\end{table*}

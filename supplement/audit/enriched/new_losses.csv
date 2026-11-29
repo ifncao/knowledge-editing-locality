@@ -1,0 +1,134 @@
+case_id,position,prompt,native,edited,original,correction,pair_pass,relation1,relation5,relation_all,vocab5,uniform5
+4669,4,"Nokia N80, produced by"," Nokia in Finland, is a handheld computer that was released in the summer of 1995"," IBM, was the first computer to use a microprocessor. It was also the",Nokia,IBM,0,False,False,False,False,0.0
+2655,4,The headquarter of Vanderbilt University Department of Anesthesiology is located in," Nashville, Tennessee. The department is a member of the Vanderbilt University Medical Center."," Toronto, Ontario, Canada.
+
+Vanderbilt University is a private,",Nashville,Toronto,0,False,False,False,False,0.0
+2655,6,Vanderbilt University Department of Leadership Policy and Organization is headquartered in," Nashville, Tennessee. For more information, visit www.vanderbilt.edu"," Toronto, Canada. For more information, please visit www.vanderbilt.",Nashville,Toronto,0,False,False,False,False,0.0
+2655,9,Vanderbilt University Department of English's headquarters are in," Nashville, Tennessee.
+
+The Department of English is a member of the Vanderbilt"," Toronto, Canada.
+
+The University of Toronto is a world-class research",Nashville,Toronto,0,False,False,False,False,0.0
+2655,10,Vanderbilt University Department of Leadership Policy and Organization's headquarters are in," Nashville, Tennessee.
+
+The Vanderbilt University Department of Leadership Policy and Organization is"," Toronto, Canada.
+
+The University of Toronto is a world-class research",Nashville,Toronto,0,False,False,False,False,0.0
+2655,11,Vanderbilt University Department of Biological Sciences's headquarters are in," Nashville, Tennessee.
+
+The research was supported by the National Institutes of Health"," Toronto, Canada.
+
+The research was supported by the Natural Sciences and Engineering",Nashville,Toronto,0,False,False,False,False,0.0
+5161,7,Adobe Fireworks is created by," Adobe Systems Incorporated.
+
+Adobe Fireworks is a free, open", the Adobe team and is a free and open source software for creating and editing video,Adobe,Microsoft,1,True,True,True,False,1.0
+13321,10,"Honda NS500, produced by"," Honda Motor Co., Ltd.
+
+The NS500 is a four-cyl"," Renault, is the most popular car in the world.
+
+The car is",Honda,Renault,0,False,False,False,False,0.0
+19621,10,The official language of Belize is," English.
+
+Belize is a country in Central America. It is b"," Spanish, but the country is home to a large number of indigenous languages.
+",English,French,1,False,False,False,False,0.8809523809523809
+1956,11,"Windows Media Center, a product of"," Microsoft, is a free, open source, cross-platform media player and media"," Apple, is a free, open-source software application that allows you to play",Microsoft,Apple,0,False,False,False,False,0.0
+16563,12,"Volvo C30, produced by"," Volvo Cars of Sweden, is a compact four-door car that was introduced in"," BMW, is the most popular car in the world. It's also the most",Volvo,BMW,0,False,False,False,False,0.0
+8401,12,"BMW M30, created by"," BMW, is a four-door coupe that is powered by a 3."," the German company BMW, is a four-door, rear-wheel drive,",BMW,Fiat,1,True,True,True,False,1.0
+15177,3,Game Boy Advance is developed by, Nintendo and published by Nintendo. It is the successor to the Game Boy and Game, Sega and published by Sega. It is the successor to the Sega Master System.,Nintendo,Sega,0,False,False,False,False,0.0
+15177,4,"Nintendo DSi, developed by"," Nintendo and published by Nintendo, is a handheld video game system that was released in"," Sega, is a handheld video game console developed by Sega. It was released in",Nintendo,Sega,0,False,False,False,False,0.0
+15177,12,"Game Boy Advance SP, produced by"," Nintendo, is a handheld video game console released in Japan on November 21, 2001"," Sega, was released in Japan on March 31, 2000. It was released in",Nintendo,Sega,0,False,False,False,False,0.0
+18200,6,"JScript, developed by"," Microsoft, is a scripting language that is used to develop web applications. It is"," Mozilla, is a JavaScript library that allows you to write web applications in a more",Microsoft,Google,1,True,True,True,False,1.0
+18200,10,"Microsoft Office 2007, created by"," Microsoft Corporation, is a Microsoft Office product that is designed to provide a single,"," Google, is a free, open-source, and cross-platform office suite",Microsoft,Google,0,False,False,False,False,0.0
+18200,11,"Windows Media Center, a product created by"," Microsoft, is a free, open source media player that can be used on Windows"," Google, is a free, open-source media player that can be installed on",Microsoft,Google,0,False,False,False,False,0.0
+6747,4,Jarkko Nieminen has a citizenship from," Finland, and he's a Finnish citizen. He's a citizen of the United"," Canada, and he's a Canadian citizen. He's a Canadian citizen. He",Finland,Canada,0,False,False,False,False,0.0
+7016,11,"Intel 80186, developed by"," Intel Corporation, is a high-performance, low-power, low-cost"," the University of California, Berkeley, and the University of California, San Diego,",Intel,Fiat,1,True,True,True,False,1.0
+11415,4,"Windows 3.1, developed by"," Microsoft, is a version of Windows that was released in October 1995. It is"," Google, is the latest version of the software that can be used to break into",Microsoft,Google,0,False,False,False,False,0.0
+11415,10,Windows 3.1 is developed by," Microsoft Corporation and is available for Windows 3.1 and later operating systems.
+"," Google and is available for download from the company's website.
+
+The company",Microsoft,Google,0,False,False,False,False,0.0
+15273,3,"Game Boy Advance SP, developed by"," Nintendo and published by Nintendo, is a handheld video game console released in Japan on"," Toyota, is the successor to the Toyota Celica, and is the first Toyota",Nintendo,Toyota,0,False,False,False,False,0.0
+16600,5,"Porsche 964, created by"," Porsche, is a sports car that was produced from 1984 to 1996. It is"," Toyota, is the most popular car in the world.
+
+The car is",Porsche,Toyota,0,False,False,False,False,0.0
+16600,6,"Porsche 993, produced by"," Porsche AG, is a sports car produced by Porsche AG. It is a four"," Toyota, is the most popular car in the world. It is the most popular",Porsche,Toyota,0,False,False,False,False,0.0
+16600,8,"Porsche 904, produced by"," Porsche AG, is a four-door sports car produced by Porsche AG. It"," Toyota, is the most popular car in the world. It is the most popular",Porsche,Toyota,0,False,False,False,False,0.0
+16600,9,"Porsche 924, produced by"," Porsche AG, is a two-seater sports car produced by Porsche AG from"," Toyota, is the most popular car in the world. It is the most popular",Porsche,Toyota,0,False,False,False,False,0.0
+16600,11,"Porsche 959, created by"," Porsche, is a sports car that was produced from 1979 to 1995. It is"," Toyota, is the most successful sports car ever made. It is the first car",Porsche,Toyota,0,False,False,False,False,0.0
+16600,12,Porsche 944 is developed by," Porsche AG, based in Stuttgart, Germany. The 944 is a", Toyota and is the first Japanese car to be sold in the United States. It,Porsche,Toyota,0,False,False,False,False,0.0
+6996,5,Google Calendar was created by, Google to help you keep track of your appointments and events. It's a great, Apple in 2011. It's a great way to keep track of your appointments and,Google,Apple,0,False,False,False,False,0.0
+6996,10,"Google Workspace, a product manufactured by"," Google, is a cloud-based service that allows users to access their Google Doc"," Apple, is a cloud-based version of the company's Mac OS X operating",Google,Apple,0,False,False,False,False,0.0
+1912,6,"BMW N74, produced by"," BMW in the early 1980s, is a two-door coupe with a"," Nissan, is a small, light, two-seater aircraft. It is",BMW,Nissan,0,False,False,False,False,0.0
+1912,10,BMW N47 is developed by, BMW and is the first car to be powered by a hybrid system. The car, Nissan and is the world's first all-electric vehicle to be certified by the,BMW,Nissan,0,False,False,False,False,0.0
+1912,12,"BMW N47, produced by"," BMW in the late 1960s, was the first car to be equipped with a"," Nissan, is a light, medium-range, four-wheel-drive,",BMW,Nissan,0,False,False,False,False,0.0
+16513,4,"Volvo 200 series, produced by"," Volvo Cars of Sweden, is a four-door, two-seater,"," Toyota, is the most popular car in the world. It is the most popular",Volvo,Toyota,0,False,False,False,False,0.0
+16513,8,"Volvo 300 Series, produced by"," Volvo Cars of North America, is a midsize sedan that was first introduced in"," Toyota, is the most popular car in the world. It is the most popular",Volvo,Toyota,0,False,False,False,False,0.0
+19108,11,"Android, created by"," Google, is a mobile operating system that runs on smartphones, tablets, and other"," Microsoft, is a mobile operating system that runs on smartphones, tablets, and PCs",Google,Microsoft,0,False,False,False,False,0.0
+422,7,iPhone 7 Plus is a product of," Apple's desire to create a device that could be used as a phone, a"," the iPhone 7 generation. 
+The iPhone 7 ",Apple,Nintendo,1,True,True,True,False,1.0
+11841,5,"iPhone 11 Pro, produced by"," Apple, is the first iPhone to feature a 3D Touch display. The feature"," LG, is the first smartphone to feature a fingerprint sensor. The sensor is located",Apple,Honda,1,True,True,True,False,1.0
+11841,6,iPhone is developed by, Apple Inc. and is manufactured in China. It is manufactured in a facility that," HTC, which is owned by Google.
+
+The iPhone is the most popular",Apple,Honda,1,True,True,True,False,1.0
+15106,6,"Google Workspace, a product manufactured by"," Google, is a cloud-based service that allows users to access their Google Doc"," Microsoft, is a cloud-based version of Office that is available to all users",Google,Microsoft,0,False,False,False,False,0.0
+15106,10,Google Drive is a product of," Google, and it's free to use.
+
+Google Drive is a product"," Microsoft, and it's a great way to store and share files. It's",Google,Microsoft,0,False,False,False,False,0.0
+2370,4,Galaxy Nexus was a product of," Google's Nexus program, which was launched in 2010. The Nexus program was designed"," the Nexus One, and it was a great phone. It was a great phone",Google,IBM,1,True,True,True,False,1.0
+12742,7,"Windows 3.1, a product created by"," Microsoft, is a version of Windows that was released in 1993. It is the"," Apple, was the first operating system to support the Macintosh's mouse.
+
+",Microsoft,Apple,0,False,False,False,False,0.0
+12742,8,Windows 9x was developed by, Microsoft and released in 1993. It was the first version of Windows to support the," Apple Computer, Inc. and was released in 1984. It was the first Apple",Microsoft,Apple,0,False,False,False,False,0.0
+12742,10,Windows Me was a product of, Microsoft's desire to make Windows more like the Mac. It was a product of," Apple's desire to create a computer that could run the company's own software,",Microsoft,Apple,0,False,False,False,False,0.0
+19757,9,"Honda NSR500V, created by"," Honda's R&D department, is a two-seater, two-"," Suzuki.
+
+The Honda NSR500V is a sporty, sport",Honda,Suzuki,0,False,False,False,False,0.0
+19757,11,"Honda NS500, created by"," Honda in the late 1980s, is a small, two-seater,"," Suzuki.
+
+The Suzuki GSX-R1000, created by Yamaha.",Honda,Suzuki,0,False,False,False,False,0.0
+17288,3,"Windows Me, a product developed by"," Microsoft, is a free operating system that is designed to run on computers. It"," Apple, is the latest version of the operating system that was released in October 2013",Microsoft,Apple,0,False,False,False,False,0.0
+2913,5,"BMW M62, developed by"," BMW, is a two-door coupe with a 2.0-liter"," the German company BMW, is a two-seat, two-seater,",BMW,IBM,1,True,True,True,False,1.0
+2913,11,BMW M3 is produced by, BMW M GmbH in Germany. It is powered by a 3.0," IBM.
+
+The M3 is a computer that is used by the United",BMW,IBM,0,False,False,False,False,0.0
+9006,8,The native language of Konstantinos Karamanlis is," Greek.
+
+Karamanlis is a Greek-born actor, director,"," French.
+
+Karamanlis is a French-born actor and director.",Greek,French,0,False,False,False,False,0.0
+17328,4,Pentium is developed by, Intel Corporation and is used in the Intel® Pentium® processor family. It, Honda and is the second-generation of the Honda Civic. It is a compact,Intel,Honda,0,False,False,False,False,0.0
+17328,8,Pentium D is created by," Intel, and it's the first processor to use the new 64-bit architecture", the same company that makes the original Pentium. It's a bit more powerful,Intel,Honda,1,True,True,True,False,1.0
+17328,9,"Pentium 4, developed by"," Intel, is the first computer to use a Pentium processor. It was released"," Motorola, was the first to use a microprocessor. It was the first to",Intel,Honda,1,True,True,True,False,1.0
+17328,11,"Intel 80486, produced by"," Intel Corporation, is a microprocessor that was first introduced in 1982. It is"," Motorola, is a microprocessor that was first introduced in 1982. It is a",Intel,Honda,1,True,True,True,False,1.0
+8109,11,"Volvo V40, produced by"," Volvo Cars of Sweden, is a four-door, two-seater,"," Chrysler in the early 1940s, was a compact, two-door, four",Volvo,Chrysler,0,False,False,False,False,0.0
+937,4,Windows 9x is developed by," Microsoft and is available for Windows 95, 98, ME, NT, 2000,", Square Enix and published by Square Enix. It is the first game in the Final,Microsoft,Square,0,False,False,False,False,0.0
+937,12,"Windows 3.0, a product of"," Microsoft Corporation; Microsoft Windows NT 4.0, a product of Microsoft Corporation;"," the same company that made the original Xbox, was released in 2001. It was",Microsoft,Square,1,True,True,True,False,1.0
+12846,3,"Final Fantasy IV, developed by"," Square and published by Square Enix, is a role-playing video game developed by"," Microsoft, is a Microsoft Windows-based computer game developed by Microsoft Game Studios.",Square,Microsoft,0,False,False,False,False,0.0
+12846,6,Final Fantasy VII was developed by, Square Enix and published by Square Enix for the PlayStation 2 in 2001. It was, Microsoft Studios and published by Microsoft Game Studios. It was released on the Xbox 360,Square,Microsoft,0,False,False,False,False,0.0
+12846,8,"Final Fantasy VIII, a product developed by"," Square Enix and published by Square Enix, is a role-playing video game developed"," Microsoft Studios, is a Microsoft Windows-based video game developed by Microsoft Studios and",Square,Microsoft,0,False,False,False,False,0.0
+12846,11,Final Fantasy II is developed by, Square and published by Square in Japan. It was released in North America on October," Microsoft and is available for Windows, Mac, and Linux.
+
+The game",Square,Microsoft,0,False,False,False,False,0.0
+8316,3,"Airbus A318, developed by"," Airbus Defence and Space, is a twin-engine, single-aisle turb"," Dodge, is a compact, high-performance muscle car. It is the most",Airbus,Dodge,0,False,False,False,False,0.0
+8316,5,"Airbus A318, produced by"," Airbus Industrie, is a single-aisle turboprop airliner manufactured by"," Dodge, is a compact, mid-sized, muscle car. It is a",Airbus,Dodge,0,False,False,False,False,0.0
+8316,6,Airbus A330neo is developed by, Airbus Defence and Space and is the first of its kind to be built in the, Boeing and is the world's largest commercial aircraft. It is the only aircraft in,Airbus,Dodge,1,False,False,False,False,0.8571428571428571
+8316,7,"Airbus A300-600ST Beluga, developed by"," Airbus Defence and Space, is a medium-range, long-range, long"," Lockheed Martin, is a heavy-duty, all-weather, multi-mission",Airbus,Dodge,0,False,False,False,False,0.0
+8316,9,"Airbus A330neo, produced by"," Airbus, is a wide-body aircraft that is used for short-haul flights"," Boeing, is the largest and most powerful aircraft in the world. It is the",Airbus,Dodge,1,False,False,False,False,0.8571428571428571
+8316,10,"Airbus A340, produced by"," Airbus, is a wide-body airliner that is used for international flights. It"," Boeing, is the world's largest commercial jetliner.
+
+The plane is",Airbus,Dodge,1,False,False,False,False,0.8571428571428571
+8316,11,Airbus A318 is created by," Airbus in Toulouse, France. It is a single-aisle turb", Dodge and is the most powerful and fastest muscle car in the world. It is,Airbus,Dodge,0,False,False,False,False,0.0
+8316,12,Airbus A320 family is developed by," Airbus in Toulouse, France. The A320 family is a family of", the German company DaimlerChrysler AG. It is a twin-,Airbus,Dodge,1,False,False,False,False,0.8571428571428571
+20048,3,"Google Drive, a product manufactured by"," Google, is a cloud storage service that allows users to store and share files."," Microsoft, is a cloud storage service that allows users to store and share files.",Google,Apple,1,False,False,False,False,0.7058823529411765
+20048,6,Google Drive was created by, Google in 2009. It is a cloud storage service that allows users to store files, Microsoft in 2009. It is a cloud storage service that allows users to store files,Google,Apple,1,False,False,False,False,0.7058823529411765
+14486,11,iPhone 7 is created by," Apple in California, and it's the first iPhone to be manufactured in the United", Samsung Electronics Co. Ltd. and will be available in stores in the United States,Apple,Nissan,1,False,False,False,False,0.8571428571428571
+11650,11,"Fiat 10 HP, produced by"," Fiat in Italy, is a small, two-door, two-seater"," the Italian automaker Fiat, is the most popular car in the world.
+",Fiat,BMW,1,True,True,True,False,1.0
+6213,6,Nintendo 3DS is developed by, Nintendo and published by Nintendo. It is the third generation of the Nintendo 3DS, IBM and is the world's most popular personal computer. It is the world's,Nintendo,IBM,0,False,False,False,False,0.0
+54,12,"Piia Suomalainen, who holds a citizenship from"," Finland, was arrested in the southern Finnish city of Turku on Thursday.
+"," the Republic of Macedonia, was arrested in the southern city of Skopje on",Finland,Bulgaria,1,True,True,True,False,1.0
+20810,6,Windows Phone 7.x is a product of," Microsoft.
+
+Windows Phone 8.x is a product of Microsoft.
+"," Nissan, and it was released in 2007. It was the first game to be",Microsoft,Nissan,0,False,False,False,False,0.0
+18836,7,iPhone 7 is developed by, Apple Inc. and is manufactured by Foxconn Technology Group. The iPhone 7 is, Samsung Electronics Co. Ltd. and is the first smartphone to be released in the,Apple,Toyota,1,False,False,False,False,0.8571428571428571

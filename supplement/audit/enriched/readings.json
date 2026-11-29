@@ -1,0 +1,48 @@
+{
+  "ambiguous or unresolved": {
+    "edit_ids": [
+      54,
+      422,
+      2370
+    ],
+    "questions": 3,
+    "relation_flags": 0,
+    "vocabulary_flags": 3
+  },
+  "conflicting attribution": {
+    "edit_ids": [
+      7016,
+      8316,
+      11841,
+      14486,
+      17328,
+      18200,
+      18836,
+      19621,
+      20048
+    ],
+    "questions": 15,
+    "relation_flags": 9,
+    "vocabulary_flags": 15
+  },
+  "explicit original": {
+    "edit_ids": [
+      2913,
+      5161,
+      8401,
+      11650
+    ],
+    "questions": 4,
+    "relation_flags": 0,
+    "vocabulary_flags": 4
+  },
+  "recoverable description": {
+    "edit_ids": [
+      937,
+      17328
+    ],
+    "questions": 2,
+    "relation_flags": 0,
+    "vocabulary_flags": 2
+  }
+}

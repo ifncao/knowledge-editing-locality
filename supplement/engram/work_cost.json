@@ -1,0 +1,1810 @@
+{
+  "ordinary/held/clean": {
+    "all_candidate_count": {
+      "maximum": 121,
+      "mean": 77.046875,
+      "median": 75.0,
+      "minimum": 38,
+      "n": 384,
+      "total": 29586
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 671,
+      "mean": 299.84375,
+      "median": 254.5,
+      "minimum": 49,
+      "n": 384,
+      "total": 115140
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 24,
+      "mean": 4.716145833333333,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1811
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 15,
+      "mean": 7.223958333333333,
+      "median": 7.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2774
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 25,
+      "mean": 11.489583333333334,
+      "median": 10.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 4412
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 64,
+      "mean": 28.515625,
+      "median": 25.0,
+      "minimum": 10,
+      "n": 384,
+      "total": 10950
+    }
+  },
+  "ordinary/held/plain_4": {
+    "all_candidate_count": {
+      "maximum": 121,
+      "mean": 77.046875,
+      "median": 75.0,
+      "minimum": 38,
+      "n": 384,
+      "total": 29586
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 671,
+      "mean": 299.84375,
+      "median": 254.5,
+      "minimum": 49,
+      "n": 384,
+      "total": 115140
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 12,
+      "mean": 4.591145833333333,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1763
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 15,
+      "mean": 7.223958333333333,
+      "median": 7.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2774
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 25,
+      "mean": 11.489583333333334,
+      "median": 10.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 4412
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 64,
+      "mean": 28.515625,
+      "median": 25.0,
+      "minimum": 10,
+      "n": 384,
+      "total": 10950
+    }
+  },
+  "ordinary/held/plain_64": {
+    "all_candidate_count": {
+      "maximum": 121,
+      "mean": 77.046875,
+      "median": 75.0,
+      "minimum": 38,
+      "n": 384,
+      "total": 29586
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 671,
+      "mean": 299.84375,
+      "median": 254.5,
+      "minimum": 49,
+      "n": 384,
+      "total": 115140
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 24,
+      "mean": 4.46875,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1716
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 15,
+      "mean": 7.223958333333333,
+      "median": 7.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2774
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 25,
+      "mean": 11.489583333333334,
+      "median": 10.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 4412
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 64,
+      "mean": 28.515625,
+      "median": 25.0,
+      "minimum": 10,
+      "n": 384,
+      "total": 10950
+    }
+  },
+  "ordinary/held/retention_4": {
+    "all_candidate_count": {
+      "maximum": 121,
+      "mean": 77.046875,
+      "median": 75.0,
+      "minimum": 38,
+      "n": 384,
+      "total": 29586
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 671,
+      "mean": 299.84375,
+      "median": 254.5,
+      "minimum": 49,
+      "n": 384,
+      "total": 115140
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 12,
+      "mean": 4.572916666666667,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1756
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 15,
+      "mean": 7.223958333333333,
+      "median": 7.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2774
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 25,
+      "mean": 11.489583333333334,
+      "median": 10.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 4412
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 64,
+      "mean": 28.515625,
+      "median": 25.0,
+      "minimum": 10,
+      "n": 384,
+      "total": 10950
+    }
+  },
+  "ordinary/held/retention_64": {
+    "all_candidate_count": {
+      "maximum": 121,
+      "mean": 77.046875,
+      "median": 75.0,
+      "minimum": 38,
+      "n": 384,
+      "total": 29586
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 671,
+      "mean": 299.84375,
+      "median": 254.5,
+      "minimum": 49,
+      "n": 384,
+      "total": 115140
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 24,
+      "mean": 4.557291666666667,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1750
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 15,
+      "mean": 7.223958333333333,
+      "median": 7.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2774
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 25,
+      "mean": 11.489583333333334,
+      "median": 10.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 4412
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 64,
+      "mean": 28.515625,
+      "median": 25.0,
+      "minimum": 10,
+      "n": 384,
+      "total": 10950
+    }
+  },
+  "ordinary/held/setup": {
+    "all_candidates_including_two_focal": {
+      "maximum": 121,
+      "mean": 77.046875,
+      "median": 75.0,
+      "minimum": 38,
+      "n": 384,
+      "total": 29586
+    },
+    "canonical_answers": {
+      "maximum": 120,
+      "mean": 76.046875,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29202
+    },
+    "native_all_candidate_tokens": {
+      "maximum": 671,
+      "mean": 299.84375,
+      "median": 254.5,
+      "minimum": 49,
+      "n": 384,
+      "total": 115140
+    },
+    "native_backbone_forwards": {
+      "maximum": 4,
+      "mean": 2.1380208333333335,
+      "median": 2.0,
+      "minimum": 1,
+      "n": 384,
+      "total": 821
+    },
+    "native_head_projection_positions": {
+      "maximum": 554,
+      "mean": 162.7265625,
+      "median": 93.0,
+      "minimum": 10,
+      "n": 384,
+      "total": 62487
+    },
+    "native_physical_input_tokens": {
+      "maximum": 3074,
+      "mean": 1334.6979166666667,
+      "median": 1160.5,
+      "minimum": 152,
+      "n": 384,
+      "total": 512524
+    },
+    "native_prefixes": {
+      "maximum": 554,
+      "mean": 162.7265625,
+      "median": 93.0,
+      "minimum": 10,
+      "n": 384,
+      "total": 62487
+    },
+    "native_rep_sequences": {
+      "maximum": 106,
+      "mean": 52.145833333333336,
+      "median": 48.0,
+      "minimum": 8,
+      "n": 384,
+      "total": 20024
+    },
+    "native_teacher_forced_unique_edges": {
+      "maximum": 637,
+      "mean": 238.7734375,
+      "median": 164.5,
+      "minimum": 49,
+      "n": 384,
+      "total": 91689
+    },
+    "native_width": {
+      "maximum": 33,
+      "mean": 24.755208333333332,
+      "median": 24.0,
+      "minimum": 19,
+      "n": 384,
+      "total": 9506
+    }
+  },
+  "ordinary/neighbor/clean": {
+    "all_candidate_count": {
+      "maximum": 120,
+      "mean": 75.9375,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29160
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 667,
+      "mean": 294.6666666666667,
+      "median": 250.5,
+      "minimum": 48,
+      "n": 384,
+      "total": 113152
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 24,
+      "mean": 4.744791666666667,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1822
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 20,
+      "mean": 7.182291666666667,
+      "median": 6.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2758
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 28,
+      "mean": 11.440104166666666,
+      "median": 9.5,
+      "minimum": 3,
+      "n": 384,
+      "total": 4393
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 67,
+      "mean": 28.440104166666668,
+      "median": 22.5,
+      "minimum": 8,
+      "n": 384,
+      "total": 10921
+    }
+  },
+  "ordinary/neighbor/plain_4": {
+    "all_candidate_count": {
+      "maximum": 120,
+      "mean": 75.9375,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29160
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 667,
+      "mean": 294.6666666666667,
+      "median": 250.5,
+      "minimum": 48,
+      "n": 384,
+      "total": 113152
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 24,
+      "mean": 4.7890625,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1839
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 20,
+      "mean": 7.182291666666667,
+      "median": 6.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2758
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 28,
+      "mean": 11.440104166666666,
+      "median": 9.5,
+      "minimum": 3,
+      "n": 384,
+      "total": 4393
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 67,
+      "mean": 28.440104166666668,
+      "median": 22.5,
+      "minimum": 8,
+      "n": 384,
+      "total": 10921
+    }
+  },
+  "ordinary/neighbor/plain_64": {
+    "all_candidate_count": {
+      "maximum": 120,
+      "mean": 75.9375,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29160
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 667,
+      "mean": 294.6666666666667,
+      "median": 250.5,
+      "minimum": 48,
+      "n": 384,
+      "total": 113152
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 24,
+      "mean": 4.830729166666667,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1855
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 20,
+      "mean": 7.182291666666667,
+      "median": 6.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2758
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 28,
+      "mean": 11.440104166666666,
+      "median": 9.5,
+      "minimum": 3,
+      "n": 384,
+      "total": 4393
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 67,
+      "mean": 28.440104166666668,
+      "median": 22.5,
+      "minimum": 8,
+      "n": 384,
+      "total": 10921
+    }
+  },
+  "ordinary/neighbor/retention_4": {
+    "all_candidate_count": {
+      "maximum": 120,
+      "mean": 75.9375,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29160
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 667,
+      "mean": 294.6666666666667,
+      "median": 250.5,
+      "minimum": 48,
+      "n": 384,
+      "total": 113152
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 24,
+      "mean": 4.825520833333333,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1853
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 20,
+      "mean": 7.182291666666667,
+      "median": 6.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2758
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 28,
+      "mean": 11.440104166666666,
+      "median": 9.5,
+      "minimum": 3,
+      "n": 384,
+      "total": 4393
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 67,
+      "mean": 28.440104166666668,
+      "median": 22.5,
+      "minimum": 8,
+      "n": 384,
+      "total": 10921
+    }
+  },
+  "ordinary/neighbor/retention_64": {
+    "all_candidate_count": {
+      "maximum": 120,
+      "mean": 75.9375,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29160
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 667,
+      "mean": 294.6666666666667,
+      "median": 250.5,
+      "minimum": 48,
+      "n": 384,
+      "total": 113152
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 24,
+      "mean": 4.7890625,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1839
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 20,
+      "mean": 7.182291666666667,
+      "median": 6.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2758
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 28,
+      "mean": 11.440104166666666,
+      "median": 9.5,
+      "minimum": 3,
+      "n": 384,
+      "total": 4393
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 67,
+      "mean": 28.440104166666668,
+      "median": 22.5,
+      "minimum": 8,
+      "n": 384,
+      "total": 10921
+    }
+  },
+  "ordinary/neighbor/setup": {
+    "all_candidates_including_two_focal": {
+      "maximum": 120,
+      "mean": 75.9375,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29160
+    },
+    "canonical_answers": {
+      "maximum": 120,
+      "mean": 75.9375,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29160
+    },
+    "native_all_candidate_tokens": {
+      "maximum": 667,
+      "mean": 294.6666666666667,
+      "median": 250.5,
+      "minimum": 48,
+      "n": 384,
+      "total": 113152
+    },
+    "native_backbone_forwards": {
+      "maximum": 4,
+      "mean": 2.1041666666666665,
+      "median": 2.0,
+      "minimum": 1,
+      "n": 384,
+      "total": 808
+    },
+    "native_head_projection_positions": {
+      "maximum": 551,
+      "mean": 157.625,
+      "median": 89.5,
+      "minimum": 10,
+      "n": 384,
+      "total": 60528
+    },
+    "native_physical_input_tokens": {
+      "maximum": 2730,
+      "mean": 1278.6458333333333,
+      "median": 1092.0,
+      "minimum": 160,
+      "n": 384,
+      "total": 491000
+    },
+    "native_prefixes": {
+      "maximum": 551,
+      "mean": 157.625,
+      "median": 89.5,
+      "minimum": 10,
+      "n": 384,
+      "total": 60528
+    },
+    "native_rep_sequences": {
+      "maximum": 105,
+      "mean": 50.958333333333336,
+      "median": 46.5,
+      "minimum": 8,
+      "n": 384,
+      "total": 19568
+    },
+    "native_teacher_forced_unique_edges": {
+      "maximum": 633,
+      "mean": 232.5625,
+      "median": 160.5,
+      "minimum": 48,
+      "n": 384,
+      "total": 89304
+    },
+    "native_width": {
+      "maximum": 34,
+      "mean": 24.057291666666668,
+      "median": 23.0,
+      "minimum": 19,
+      "n": 384,
+      "total": 9238
+    }
+  },
+  "paired/held/clean": {
+    "all_candidate_count": {
+      "maximum": 121,
+      "mean": 77.046875,
+      "median": 75.0,
+      "minimum": 38,
+      "n": 384,
+      "total": 29586
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 671,
+      "mean": 299.84375,
+      "median": 254.5,
+      "minimum": 49,
+      "n": 384,
+      "total": 115140
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 12,
+      "mean": 4.53125,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1740
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 15,
+      "mean": 7.223958333333333,
+      "median": 7.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2774
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 25,
+      "mean": 11.606770833333334,
+      "median": 10.5,
+      "minimum": 4,
+      "n": 384,
+      "total": 4457
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 66,
+      "mean": 28.786458333333332,
+      "median": 25.0,
+      "minimum": 12,
+      "n": 384,
+      "total": 11054
+    }
+  },
+  "paired/held/plain_4": {
+    "all_candidate_count": {
+      "maximum": 121,
+      "mean": 77.046875,
+      "median": 75.0,
+      "minimum": 38,
+      "n": 384,
+      "total": 29586
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 671,
+      "mean": 299.84375,
+      "median": 254.5,
+      "minimum": 49,
+      "n": 384,
+      "total": 115140
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 12,
+      "mean": 4.450520833333333,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1709
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 15,
+      "mean": 7.223958333333333,
+      "median": 7.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2774
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 25,
+      "mean": 11.606770833333334,
+      "median": 10.5,
+      "minimum": 4,
+      "n": 384,
+      "total": 4457
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 66,
+      "mean": 28.786458333333332,
+      "median": 25.0,
+      "minimum": 12,
+      "n": 384,
+      "total": 11054
+    }
+  },
+  "paired/held/plain_64": {
+    "all_candidate_count": {
+      "maximum": 121,
+      "mean": 77.046875,
+      "median": 75.0,
+      "minimum": 38,
+      "n": 384,
+      "total": 29586
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 671,
+      "mean": 299.84375,
+      "median": 254.5,
+      "minimum": 49,
+      "n": 384,
+      "total": 115140
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 13,
+      "mean": 4.359375,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1674
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 15,
+      "mean": 7.223958333333333,
+      "median": 7.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2774
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 25,
+      "mean": 11.606770833333334,
+      "median": 10.5,
+      "minimum": 4,
+      "n": 384,
+      "total": 4457
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 66,
+      "mean": 28.786458333333332,
+      "median": 25.0,
+      "minimum": 12,
+      "n": 384,
+      "total": 11054
+    }
+  },
+  "paired/held/retention_4": {
+    "all_candidate_count": {
+      "maximum": 121,
+      "mean": 77.046875,
+      "median": 75.0,
+      "minimum": 38,
+      "n": 384,
+      "total": 29586
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 671,
+      "mean": 299.84375,
+      "median": 254.5,
+      "minimum": 49,
+      "n": 384,
+      "total": 115140
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 12,
+      "mean": 4.497395833333333,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1727
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 15,
+      "mean": 7.223958333333333,
+      "median": 7.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2774
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 25,
+      "mean": 11.606770833333334,
+      "median": 10.5,
+      "minimum": 4,
+      "n": 384,
+      "total": 4457
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 66,
+      "mean": 28.786458333333332,
+      "median": 25.0,
+      "minimum": 12,
+      "n": 384,
+      "total": 11054
+    }
+  },
+  "paired/held/retention_64": {
+    "all_candidate_count": {
+      "maximum": 121,
+      "mean": 77.046875,
+      "median": 75.0,
+      "minimum": 38,
+      "n": 384,
+      "total": 29586
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 671,
+      "mean": 299.84375,
+      "median": 254.5,
+      "minimum": 49,
+      "n": 384,
+      "total": 115140
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 24,
+      "mean": 4.481770833333333,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1721
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 15,
+      "mean": 7.223958333333333,
+      "median": 7.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2774
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 25,
+      "mean": 11.606770833333334,
+      "median": 10.5,
+      "minimum": 4,
+      "n": 384,
+      "total": 4457
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 66,
+      "mean": 28.786458333333332,
+      "median": 25.0,
+      "minimum": 12,
+      "n": 384,
+      "total": 11054
+    }
+  },
+  "paired/held/setup": {
+    "all_candidates_including_two_focal": {
+      "maximum": 121,
+      "mean": 77.046875,
+      "median": 75.0,
+      "minimum": 38,
+      "n": 384,
+      "total": 29586
+    },
+    "canonical_answers": {
+      "maximum": 120,
+      "mean": 76.046875,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29202
+    },
+    "native_all_candidate_tokens": {
+      "maximum": 671,
+      "mean": 299.84375,
+      "median": 254.5,
+      "minimum": 49,
+      "n": 384,
+      "total": 115140
+    },
+    "native_backbone_forwards": {
+      "maximum": 4,
+      "mean": 2.1380208333333335,
+      "median": 2.0,
+      "minimum": 1,
+      "n": 384,
+      "total": 821
+    },
+    "native_head_projection_positions": {
+      "maximum": 554,
+      "mean": 162.7265625,
+      "median": 93.0,
+      "minimum": 10,
+      "n": 384,
+      "total": 62487
+    },
+    "native_physical_input_tokens": {
+      "maximum": 3074,
+      "mean": 1334.6979166666667,
+      "median": 1160.5,
+      "minimum": 152,
+      "n": 384,
+      "total": 512524
+    },
+    "native_prefixes": {
+      "maximum": 554,
+      "mean": 162.7265625,
+      "median": 93.0,
+      "minimum": 10,
+      "n": 384,
+      "total": 62487
+    },
+    "native_rep_sequences": {
+      "maximum": 106,
+      "mean": 52.145833333333336,
+      "median": 48.0,
+      "minimum": 8,
+      "n": 384,
+      "total": 20024
+    },
+    "native_teacher_forced_unique_edges": {
+      "maximum": 637,
+      "mean": 238.7734375,
+      "median": 164.5,
+      "minimum": 49,
+      "n": 384,
+      "total": 91689
+    },
+    "native_width": {
+      "maximum": 33,
+      "mean": 24.755208333333332,
+      "median": 24.0,
+      "minimum": 19,
+      "n": 384,
+      "total": 9506
+    }
+  },
+  "paired/neighbor/clean": {
+    "all_candidate_count": {
+      "maximum": 120,
+      "mean": 75.9375,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29160
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 667,
+      "mean": 294.6666666666667,
+      "median": 250.5,
+      "minimum": 48,
+      "n": 384,
+      "total": 113152
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 24,
+      "mean": 4.697916666666667,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1804
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 20,
+      "mean": 7.182291666666667,
+      "median": 6.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2758
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 32,
+      "mean": 11.580729166666666,
+      "median": 9.5,
+      "minimum": 3,
+      "n": 384,
+      "total": 4447
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 70,
+      "mean": 28.791666666666668,
+      "median": 23.0,
+      "minimum": 10,
+      "n": 384,
+      "total": 11056
+    }
+  },
+  "paired/neighbor/plain_4": {
+    "all_candidate_count": {
+      "maximum": 120,
+      "mean": 75.9375,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29160
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 667,
+      "mean": 294.6666666666667,
+      "median": 250.5,
+      "minimum": 48,
+      "n": 384,
+      "total": 113152
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 24,
+      "mean": 4.669270833333333,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1793
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 20,
+      "mean": 7.182291666666667,
+      "median": 6.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2758
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 32,
+      "mean": 11.580729166666666,
+      "median": 9.5,
+      "minimum": 3,
+      "n": 384,
+      "total": 4447
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 70,
+      "mean": 28.791666666666668,
+      "median": 23.0,
+      "minimum": 10,
+      "n": 384,
+      "total": 11056
+    }
+  },
+  "paired/neighbor/plain_64": {
+    "all_candidate_count": {
+      "maximum": 120,
+      "mean": 75.9375,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29160
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 667,
+      "mean": 294.6666666666667,
+      "median": 250.5,
+      "minimum": 48,
+      "n": 384,
+      "total": 113152
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 24,
+      "mean": 4.627604166666667,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1777
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 20,
+      "mean": 7.182291666666667,
+      "median": 6.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2758
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 32,
+      "mean": 11.580729166666666,
+      "median": 9.5,
+      "minimum": 3,
+      "n": 384,
+      "total": 4447
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 70,
+      "mean": 28.791666666666668,
+      "median": 23.0,
+      "minimum": 10,
+      "n": 384,
+      "total": 11056
+    }
+  },
+  "paired/neighbor/retention_4": {
+    "all_candidate_count": {
+      "maximum": 120,
+      "mean": 75.9375,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29160
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 667,
+      "mean": 294.6666666666667,
+      "median": 250.5,
+      "minimum": 48,
+      "n": 384,
+      "total": 113152
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 24,
+      "mean": 4.669270833333333,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1793
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 20,
+      "mean": 7.182291666666667,
+      "median": 6.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2758
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 32,
+      "mean": 11.580729166666666,
+      "median": 9.5,
+      "minimum": 3,
+      "n": 384,
+      "total": 4447
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 70,
+      "mean": 28.791666666666668,
+      "median": 23.0,
+      "minimum": 10,
+      "n": 384,
+      "total": 11056
+    }
+  },
+  "paired/neighbor/retention_64": {
+    "all_candidate_count": {
+      "maximum": 120,
+      "mean": 75.9375,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29160
+    },
+    "all_teacher_target_tokens_before_sharing": {
+      "maximum": 667,
+      "mean": 294.6666666666667,
+      "median": 250.5,
+      "minimum": 48,
+      "n": 384,
+      "total": 113152
+    },
+    "observed_greedy_tokens_including_eos": {
+      "maximum": 24,
+      "mean": 4.6171875,
+      "median": 4.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 1773
+    },
+    "pair_candidate_count": {
+      "maximum": 2,
+      "mean": 2.0,
+      "median": 2.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 768
+    },
+    "pair_teacher_target_tokens_before_sharing": {
+      "maximum": 20,
+      "mean": 7.182291666666667,
+      "median": 6.0,
+      "minimum": 2,
+      "n": 384,
+      "total": 2758
+    },
+    "plus1_candidate_count": {
+      "maximum": 3,
+      "mean": 3.0,
+      "median": 3.0,
+      "minimum": 3,
+      "n": 384,
+      "total": 1152
+    },
+    "plus1_teacher_target_tokens_before_sharing": {
+      "maximum": 32,
+      "mean": 11.580729166666666,
+      "median": 9.5,
+      "minimum": 3,
+      "n": 384,
+      "total": 4447
+    },
+    "plus5_candidate_count": {
+      "maximum": 7,
+      "mean": 7.0,
+      "median": 7.0,
+      "minimum": 7,
+      "n": 384,
+      "total": 2688
+    },
+    "plus5_teacher_target_tokens_before_sharing": {
+      "maximum": 70,
+      "mean": 28.791666666666668,
+      "median": 23.0,
+      "minimum": 10,
+      "n": 384,
+      "total": 11056
+    }
+  },
+  "paired/neighbor/setup": {
+    "all_candidates_including_two_focal": {
+      "maximum": 120,
+      "mean": 75.9375,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29160
+    },
+    "canonical_answers": {
+      "maximum": 120,
+      "mean": 75.9375,
+      "median": 74.0,
+      "minimum": 37,
+      "n": 384,
+      "total": 29160
+    },
+    "native_all_candidate_tokens": {
+      "maximum": 667,
+      "mean": 294.6666666666667,
+      "median": 250.5,
+      "minimum": 48,
+      "n": 384,
+      "total": 113152
+    },
+    "native_backbone_forwards": {
+      "maximum": 4,
+      "mean": 2.1041666666666665,
+      "median": 2.0,
+      "minimum": 1,
+      "n": 384,
+      "total": 808
+    },
+    "native_head_projection_positions": {
+      "maximum": 551,
+      "mean": 157.625,
+      "median": 89.5,
+      "minimum": 10,
+      "n": 384,
+      "total": 60528
+    },
+    "native_physical_input_tokens": {
+      "maximum": 2730,
+      "mean": 1278.6458333333333,
+      "median": 1092.0,
+      "minimum": 160,
+      "n": 384,
+      "total": 491000
+    },
+    "native_prefixes": {
+      "maximum": 551,
+      "mean": 157.625,
+      "median": 89.5,
+      "minimum": 10,
+      "n": 384,
+      "total": 60528
+    },
+    "native_rep_sequences": {
+      "maximum": 105,
+      "mean": 50.958333333333336,
+      "median": 46.5,
+      "minimum": 8,
+      "n": 384,
+      "total": 19568
+    },
+    "native_teacher_forced_unique_edges": {
+      "maximum": 633,
+      "mean": 232.5625,
+      "median": 160.5,
+      "minimum": 48,
+      "n": 384,
+      "total": 89304
+    },
+    "native_width": {
+      "maximum": 34,
+      "mean": 24.057291666666668,
+      "median": 23.0,
+      "minimum": 19,
+      "n": 384,
+      "total": 9238
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+ "experiments/py/eval_utils_counterfact.py": "9517b4f538f72178a1fdcd869950c5846406a092d99e5c513c4ab9ae3fadd747",
+ "experiments/summarize.py": "c47151eb6b15cbede335ca449c881f7f98d24ba651c69082e9b11ba0e05fc0b7",
+ "hparams/ROME/gpt2-xl.json": "81a98b788b8fbb89718288a8831441200e7d824fd057f62cb7d913ae4da5cf42",
+ "rome/compute_u.py": "06a73593171eecdd03ab90d45daa2c6096b4335847f0c73bda9d834cdfb1d72d",
+ "rome/compute_v.py": "0bfbd7174add3b0ff0c5d911803aede8cfa1d9a6b76ea9febc07b8fd9ec1be9f",
+ "rome/layer_stats.py": "7350ea0ed5b5e0f349e5b42ff59f78d2037cf0820475c0bd5a21a081361a7012",
+ "rome/rome_main.py": "dfad8eaa83940bfd00fd3629eca23650726ede62d5a8160905f2c8a516188768",
+ "rome_git_commit": "0874014cd9837e4365f3e6f3c71400ef11509e04"
+}
